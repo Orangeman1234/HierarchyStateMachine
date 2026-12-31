@@ -1,0 +1,5 @@
+<map id="StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_edge" name="StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_edge">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,273,104"/>
+<area shape="rect" id="Node000002" href="$namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557" title=" " alt="" coords="321,35,489,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,52,308,52,308,57,273,57"/>
+</map>

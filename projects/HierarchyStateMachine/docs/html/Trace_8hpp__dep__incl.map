@@ -1,0 +1,12 @@
+<map id="SimpleStateMachine/include/SimpleStateMachine/Trace.hpp" name="SimpleStateMachine/include/SimpleStateMachine/Trace.hpp">
+<area shape="rect" id="Node000001" title="Define state machine trace records and sinks." alt="" coords="140,5,351,60"/>
+<area shape="rect" id="Node000002" href="$StateMachine_8hpp.html" title="Define the flat state machine implementation." alt="" coords="140,108,351,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="248,74,248,108,243,108,243,74"/>
+<area shape="rect" id="Node000003" href="$HierarchyStateMachine_8hpp.html" title="Define the hierarchical state machine and its transitions." alt="" coords="5,211,235,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="203,174,154,213,151,208,200,169"/>
+<area shape="rect" id="Node000005" href="$StateMachineAnalyzer_8hpp.html" title="Describe flat state machines as tables and diagrams." alt="" coords="259,211,482,265"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="291,169,340,208,336,213,287,174"/>
+<area shape="rect" id="Node000004" href="$HierarchyStateMachineAnalyzer_8hpp.html" title="Describe hierarchical state machines as reports and diagrams." alt="" coords="114,313,377,368"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="165,272,214,311,211,315,162,276"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="329,276,280,315,276,311,325,272"/>
+</map>

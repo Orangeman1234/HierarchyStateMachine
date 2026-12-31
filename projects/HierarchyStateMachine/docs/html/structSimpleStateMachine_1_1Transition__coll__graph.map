@@ -1,0 +1,3 @@
+<map id="SimpleStateMachine::Transition&lt; Source, EventType, Target, Guard &gt;" name="SimpleStateMachine::Transition&lt; Source, EventType, Target, Guard &gt;">
+<area shape="rect" id="Node000001" title="A transition selected by its source state and exact event type." alt="" coords="5,5,200,100"/>
+</map>

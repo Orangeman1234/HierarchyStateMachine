@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HierarchyStateMachine: SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::GuardScope クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">HierarchyStateMachine<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespaceSimpleStateMachine.html">SimpleStateMachine</a></li><li class="navelem"><a class="el" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html">StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;</a></li><li class="navelem"><a class="el" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_09a0cd625b57fc26a4dd283a640fcec58.html">GuardScope</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="#pri-attribs">非公開変数類</a> &#124;
+<a href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_06ebcd2562cd20bc2de8629bfe6186860.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::GuardScope クラス</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::GuardScope 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_02ad2c96ddd5f1fca7f4ae7ab5b83d735.png" border="0" usemap="#aSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_01std_1_1tuple_3_01Transitions_8_8_8_01_4_00_01Context_01_4_1_1GuardScope_coll__map" alt="Collaboration graph"/></div>
+<map name="aSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_01std_1_1tuple_3_01Transitions_8_8_8_01_4_00_01Context_01_4_1_1GuardScope_coll__map" id="aSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_01std_1_1tuple_3_01Transitions_8_8_8_01_4_00_01Context_01_4_1_1GuardScope_coll__map">
+<area shape="rect" title=" " alt="" coords="13,163,208,307"/>
+<area shape="rect" href="classSimpleStateMachine_1_1StateMachine.html" title="A flat, synchronous state machine." alt="" coords="5,5,216,100"/>
+<area shape="poly" title=" " alt="" coords="113,100,113,146,108,146,108,100"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:ae8f5c556d375c1ffcf54ce80f58351d4" id="r_ae8f5c556d375c1ffcf54ce80f58351d4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_09a0cd625b57fc26a4dd283a640fcec58.html#ae8f5c556d375c1ffcf54ce80f58351d4">GuardScope</a> (const <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">StateMachine</a> &amp;machine)</td></tr>
+<tr class="separator:ae8f5c556d375c1ffcf54ce80f58351d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a832a81f0499a212cf8608e1417ac89fc" id="r_a832a81f0499a212cf8608e1417ac89fc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_09a0cd625b57fc26a4dd283a640fcec58.html#a832a81f0499a212cf8608e1417ac89fc">~GuardScope</a> ()</td></tr>
+<tr class="separator:a832a81f0499a212cf8608e1417ac89fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+非公開変数類</h2></td></tr>
+<tr class="memitem:adefb5a0d97cb1f911dd262ca7408c9e7" id="r_adefb5a0d97cb1f911dd262ca7408c9e7"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">StateMachine</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_09a0cd625b57fc26a4dd283a640fcec58.html#adefb5a0d97cb1f911dd262ca7408c9e7">machine_</a></td></tr>
+<tr class="separator:adefb5a0d97cb1f911dd262ca7408c9e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">構築子と解体子</h2>
+<a id="ae8f5c556d375c1ffcf54ce80f58351d4" name="ae8f5c556d375c1ffcf54ce80f58351d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8f5c556d375c1ffcf54ce80f58351d4">&#9670;&#160;</a></span>GuardScope()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::GuardScope::GuardScope </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &amp;&#160;</td>
+          <td class="paramname"><em>machine</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a832a81f0499a212cf8608e1417ac89fc" name="a832a81f0499a212cf8608e1417ac89fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a832a81f0499a212cf8608e1417ac89fc">&#9670;&#160;</a></span>~GuardScope()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::GuardScope::~GuardScope </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">メンバ詳解</h2>
+<a id="adefb5a0d97cb1f911dd262ca7408c9e7" name="adefb5a0d97cb1f911dd262ca7408c9e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adefb5a0d97cb1f911dd262ca7408c9e7">&#9670;&#160;</a></span>machine_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">StateMachine</a>&amp; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::GuardScope::machine_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>SimpleStateMachine/include/SimpleStateMachine/<a class="el" href="StateMachine_8hpp_source.html">StateMachine.hpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+構築:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

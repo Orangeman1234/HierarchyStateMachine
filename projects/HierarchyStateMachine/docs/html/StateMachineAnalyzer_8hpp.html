@@ -1,0 +1,225 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HierarchyStateMachine: StateMachineAnalyzer/include/StateMachineAnalyzer/StateMachineAnalyzer.hpp ファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">HierarchyStateMachine<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_84b6331b1f67edc93c3fa2b2b5279628.html">StateMachineAnalyzer</a></li><li class="navelem"><a class="el" href="dir_fada390cb4d511f5eb2153276bd1ca09.html">include</a></li><li class="navelem"><a class="el" href="dir_89e0ab6b1209e530f576770e9382b8ac.html">StateMachineAnalyzer</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#namespaces">名前空間</a> &#124;
+<a href="#func-members">関数</a>  </div>
+  <div class="headertitle"><div class="title">StateMachineAnalyzer.hpp ファイル</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Describe flat state machines as tables and diagrams.  
+<a href="#details">[詳解]</a></p>
+<div class="textblock"><code>#include &lt;<a class="el" href="StateMachine_8hpp_source.html">SimpleStateMachine/StateMachine.hpp</a>&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
+<code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;ios&gt;</code><br />
+<code>#include &lt;ostream&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
+<code>#include &lt;tuple&gt;</code><br />
+<code>#include &lt;type_traits&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+StateMachineAnalyzer.hpp の依存先関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="StateMachineAnalyzer_8hpp__incl.png" border="0" usemap="#aStateMachineAnalyzer_2include_2StateMachineAnalyzer_2StateMachineAnalyzer_8hpp" alt=""/></div>
+<map name="aStateMachineAnalyzer_2include_2StateMachineAnalyzer_2StateMachineAnalyzer_8hpp" id="aStateMachineAnalyzer_2include_2StateMachineAnalyzer_2StateMachineAnalyzer_8hpp">
+<area shape="rect" title="Describe flat state machines as tables and diagrams." alt="" coords="2093,5,2316,60"/>
+<area shape="rect" href="StateMachine_8hpp.html" title="Define the flat state machine implementation." alt="" coords="1172,108,1328,148"/>
+<area shape="poly" title=" " alt="" coords="2094,47,1342,120,1341,115,2093,42"/>
+<area shape="rect" title=" " alt="" coords="240,269,311,295"/>
+<area shape="poly" title=" " alt="" coords="2093,38,1713,45,1213,58,752,80,586,94,527,102,488,111,457,123,426,140,372,180,327,224,295,260,291,257,323,220,368,176,424,135,454,118,487,105,526,97,585,89,752,74,1213,53,1713,39,2093,33"/>
+<area shape="rect" title=" " alt="" coords="336,269,391,295"/>
+<area shape="poly" title=" " alt="" coords="2093,38,1679,48,1411,58,1132,73,865,94,634,121,538,137,461,156,403,176,369,198,361,210,358,225,359,255,354,256,353,224,357,208,365,194,401,171,459,151,537,132,633,116,865,89,1132,68,1411,53,1679,43,2093,33"/>
+<area shape="rect" title=" " alt="" coords="1261,269,1353,295"/>
+<area shape="poly" title=" " alt="" coords="2217,60,2227,96,2233,140,2228,184,2220,205,2207,223,2189,234,2161,244,2077,259,1966,270,1837,277,1571,284,1368,284,1368,279,1571,278,1837,272,1965,265,2076,254,2160,239,2187,230,2203,219,2215,202,2223,183,2227,140,2222,97,2212,61"/>
+<area shape="rect" title=" " alt="" coords="2039,269,2099,295"/>
+<area shape="poly" title=" " alt="" coords="2228,59,2242,81,2253,107,2269,167,2267,194,2252,223,2223,250,2187,268,2148,278,2113,283,2112,277,2147,273,2185,263,2220,246,2248,220,2262,193,2264,168,2247,109,2237,84,2223,61"/>
+<area shape="rect" title=" " alt="" coords="5,269,103,295"/>
+<area shape="poly" title=" " alt="" coords="2093,38,1733,44,1246,58,761,79,560,93,408,111,308,119,226,123,190,130,154,143,117,164,79,198,69,211,63,225,57,256,52,255,58,224,64,208,75,194,114,160,151,138,188,124,226,118,307,114,407,105,560,88,761,74,1246,52,1733,39,2093,33"/>
+<area shape="rect" title=" " alt="" coords="2107,196,2193,221"/>
+<area shape="poly" title=" " alt="" coords="2199,61,2160,184,2155,182,2194,60"/>
+<area shape="rect" title=" " alt="" coords="2319,115,2375,141"/>
+<area shape="poly" title=" " alt="" coords="2246,58,2320,106,2317,110,2243,62"/>
+<area shape="rect" title=" " alt="" coords="2400,115,2441,141"/>
+<area shape="poly" title=" " alt="" coords="2276,58,2388,106,2390,106,2388,111,2386,110,2274,63"/>
+<area shape="rect" title=" " alt="" coords="2465,115,2541,141"/>
+<area shape="poly" title=" " alt="" coords="2299,58,2455,105,2462,108,2461,113,2453,111,2298,63"/>
+<area shape="rect" href="ActionGuardBase_8hpp.html" title="Define the action guard interface." alt="" coords="1402,196,1565,221"/>
+<area shape="poly" title=" " alt="" coords="1307,145,1437,189,1435,194,1305,151"/>
+<area shape="rect" href="EventBase_8hpp.html" title="Define the base type for events." alt="" coords="1589,196,1708,221"/>
+<area shape="poly" title=" " alt="" coords="1329,142,1578,191,1577,196,1328,147"/>
+<area shape="rect" href="SMContextBase_8hpp.html" title="Define the non&#45;owning shared context base." alt="" coords="1173,196,1327,221"/>
+<area shape="poly" title=" " alt="" coords="1253,148,1253,182,1247,182,1247,148"/>
+<area shape="poly" title=" " alt="" coords="1172,133,973,138,728,149,610,157,509,168,432,182,406,190,390,198,380,210,373,225,366,256,361,255,368,223,375,207,387,194,404,185,431,177,508,163,610,152,727,144,973,133,1172,128"/>
+<area shape="poly" title=" " alt="" coords="1291,146,1318,167,1340,195,1345,211,1342,229,1328,259,1323,256,1337,227,1339,212,1336,197,1315,170,1287,150"/>
+<area shape="poly" title=" " alt="" coords="1328,128,1512,134,1736,146,1934,165,2004,178,2044,194,2055,207,2063,223,2070,255,2065,256,2058,225,2051,210,2040,198,2003,183,1934,171,1735,151,1512,140,1328,134"/>
+<area shape="rect" href="SMStrategyBase_8hpp.html" title="Define the state behavior strategy interface." alt="" coords="1733,196,1890,221"/>
+<area shape="poly" title=" " alt="" coords="1328,138,1720,192,1719,197,1328,143"/>
+<area shape="rect" href="StateBase_8hpp.html" title="Define the base type for states." alt="" coords="1915,196,2031,221"/>
+<area shape="poly" title=" " alt="" coords="1329,133,1579,157,1901,193,1901,199,1579,162,1328,139"/>
+<area shape="rect" href="Trace_8hpp.html" title="Define state machine trace records and sinks." alt="" coords="89,196,173,221"/>
+<area shape="poly" title=" " alt="" coords="1172,134,996,139,753,151,475,170,193,199,187,199,186,194,192,193,474,165,753,146,995,134,1171,128"/>
+<area shape="rect" title=" " alt="" coords="133,269,213,295"/>
+<area shape="poly" title=" " alt="" coords="1172,135,989,142,757,155,531,174,438,185,368,199,323,212,279,230,206,265,204,260,277,225,321,207,367,193,437,180,530,168,756,150,989,137,1172,129"/>
+<area shape="rect" href="Transition_8hpp.html" title="Define transition types and the default guard." alt="" coords="627,196,740,221"/>
+<area shape="poly" title=" " alt="" coords="1172,142,754,199,753,193,1172,136"/>
+<area shape="rect" href="TransitionGuardBase_8hpp.html" title="Define the transition guard interface." alt="" coords="765,196,949,221"/>
+<area shape="poly" title=" " alt="" coords="1172,147,928,196,927,191,1171,142"/>
+<area shape="rect" href="TransitionGuardBinding_8hpp.html" title="Bind caller&#45;owned transition guards." alt="" coords="401,196,603,221"/>
+<area shape="poly" title=" " alt="" coords="1172,140,617,198,616,193,1171,135"/>
+<area shape="rect" title=" " alt="" coords="973,196,1060,221"/>
+<area shape="poly" title=" " alt="" coords="1195,151,1065,194,1063,189,1193,145"/>
+<area shape="rect" title=" " alt="" coords="1085,196,1149,221"/>
+<area shape="poly" title=" " alt="" coords="1219,150,1149,191,1147,187,1217,146"/>
+<area shape="poly" title=" " alt="" coords="1328,130,1659,151,1873,169,2088,193,2094,194,2093,199,2087,199,1872,175,1659,156,1328,136"/>
+<area shape="poly" title=" " alt="" coords="1173,223,1161,224,1035,234,927,238,744,241,560,247,452,256,324,272,324,267,451,251,559,242,744,236,927,233,1034,228,1160,219,1173,217"/>
+<area shape="poly" title=" " alt="" coords="1173,223,1161,224,719,261,405,281,404,276,718,256,1160,219,1173,217"/>
+<area shape="poly" title=" " alt="" coords="1262,220,1291,257,1287,260,1257,223"/>
+<area shape="poly" title=" " alt="" coords="1327,214,2025,274,2025,280,1327,219"/>
+<area shape="poly" title=" " alt="" coords="156,219,241,261,238,265,153,224"/>
+<area shape="poly" title=" " alt="" coords="140,220,161,256,157,259,136,223"/>
+<area shape="poly" title=" " alt="" coords="121,223,79,262,75,258,117,219"/>
+<area shape="poly" title=" " alt="" coords="466,224,325,268,323,263,465,219"/>
+<area shape="poly" title=" " alt="" coords="603,218,614,219,1248,273,1247,279,614,224,602,223"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+被依存関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="StateMachineAnalyzer_8hpp__dep__incl.png" border="0" usemap="#aStateMachineAnalyzer_2include_2StateMachineAnalyzer_2StateMachineAnalyzer_8hppdep" alt=""/></div>
+<map name="aStateMachineAnalyzer_2include_2StateMachineAnalyzer_2StateMachineAnalyzer_8hppdep" id="aStateMachineAnalyzer_2include_2StateMachineAnalyzer_2StateMachineAnalyzer_8hppdep">
+<area shape="rect" title="Describe flat state machines as tables and diagrams." alt="" coords="25,5,248,60"/>
+<area shape="rect" href="HierarchyStateMachineAnalyzer_8hpp.html" title="Describe hierarchical state machines as reports and diagrams." alt="" coords="5,108,268,163"/>
+<area shape="poly" title=" " alt="" coords="139,74,139,108,134,108,134,74"/>
+</map>
+</div>
+</div>
+<p><a href="StateMachineAnalyzer_8hpp_source.html">[ソースコード]</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStateMachineAnalyzer_1_1TransitionLabels.html">StateMachineAnalyzer::TransitionLabels</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Display labels for one transition, in transition-table order.  <a href="structStateMachineAnalyzer_1_1TransitionLabels.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html">StateMachineAnalyzer::detail::LabelResolver&lt; std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt; &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Analyzer implementation for state and transition tuples.  <a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01In3ff90ab7b6ac215336e6b7d05b649da2.html">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::Labels</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">User-provided labels in the order of the machine's type tuples.  <a href="structStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01In3ff90ab7b6ac215336e6b7d05b649da2.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+名前空間</h2></td></tr>
+<tr class="memitem:namespaceStateMachineAnalyzer" id="r_namespaceStateMachineAnalyzer"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceStateMachineAnalyzer.html">StateMachineAnalyzer</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceStateMachineAnalyzer_1_1detail" id="r_namespaceStateMachineAnalyzer_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceStateMachineAnalyzer_1_1detail.html">StateMachineAnalyzer::detail</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+関数</h2></td></tr>
+<tr class="memitem:a11d86e3509fd76390301b3a4e957d4cf" id="r_a11d86e3509fd76390301b3a4e957d4cf"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a11d86e3509fd76390301b3a4e957d4cf"><td class="memTemplItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceStateMachineAnalyzer_1_1detail.html#a11d86e3509fd76390301b3a4e957d4cf">StateMachineAnalyzer::detail::type_name</a> ()</td></tr>
+<tr class="separator:a11d86e3509fd76390301b3a4e957d4cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14295039ab72fcc0dd958419e23d6557" id="r_a14295039ab72fcc0dd958419e23d6557"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Types&gt; </td></tr>
+<tr class="memitem:a14295039ab72fcc0dd958419e23d6557"><td class="memTemplItemLeft" align="right" valign="top">consteval std::size_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">StateMachineAnalyzer::detail::state_index</a> ()</td></tr>
+<tr class="separator:a14295039ab72fcc0dd958419e23d6557"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec4b3a1f02ad3ce6fd32ce1d11c684e8" id="r_aec4b3a1f02ad3ce6fd32ce1d11c684e8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceStateMachineAnalyzer_1_1detail.html#aec4b3a1f02ad3ce6fd32ce1d11c684e8">StateMachineAnalyzer::detail::validate_label</a> (std::string_view label)</td></tr>
+<tr class="separator:aec4b3a1f02ad3ce6fd32ce1d11c684e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9eaf7e12e28184a6c23aae8fc4c32aec" id="r_a9eaf7e12e28184a6c23aae8fc4c32aec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceStateMachineAnalyzer_1_1detail.html#a9eaf7e12e28184a6c23aae8fc4c32aec">StateMachineAnalyzer::detail::check_output</a> (const std::ostream &amp;out)</td></tr>
+<tr class="separator:a9eaf7e12e28184a6c23aae8fc4c32aec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1482f2b510cb3a37539b86ec7a20b821" id="r_a1482f2b510cb3a37539b86ec7a20b821"><td class="memTemplParams" colspan="2">template&lt;typename Machine &gt; </td></tr>
+<tr class="memitem:a1482f2b510cb3a37539b86ec7a20b821"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceStateMachineAnalyzer.html#a1482f2b510cb3a37539b86ec7a20b821">StateMachineAnalyzer::StateMachineAnalyzer</a> (const Machine &amp;) -&gt; <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer</a>&lt; Machine &gt;</td></tr>
+<tr class="memdesc:a1482f2b510cb3a37539b86ec7a20b821"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deduce the analyzer's machine type from its constructor argument.  <br /></td></tr>
+<tr class="separator:a1482f2b510cb3a37539b86ec7a20b821"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><p>Describe flat state machines as tables and diagrams. </p>
+<dl class="section copyright"><dt>著作権所有</dt><dd>Copyright (c) 2026 Atsushi Oshiro </dd></dl>
+<dl class="section user"><dt>License: MIT License</dt><dd></dd></dl>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </p>
+</div></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+構築:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

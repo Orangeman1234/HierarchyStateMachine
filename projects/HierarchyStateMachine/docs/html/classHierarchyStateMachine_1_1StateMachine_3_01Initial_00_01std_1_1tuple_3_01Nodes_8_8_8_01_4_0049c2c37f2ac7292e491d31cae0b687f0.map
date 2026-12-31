@@ -1,0 +1,5 @@
+<map id="HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;" name="HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;">
+<area shape="rect" id="Node000001" title="Hierarchical implementation for state&#45;node and transition tuples." alt="" coords="5,168,272,1312"/>
+<area shape="rect" id="Node000002" href="$classSimpleStateMachine_1_1TraceSink.html" title="Caller&#45;owned sink for synchronous, non&#45;throwing trace callbacks." alt="" coords="65,5,213,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,106,141,151,136,151,136,106"/>
+</map>

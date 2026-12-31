@@ -1,0 +1,5 @@
+<map id="SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::execute_action" name="SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::execute_action">
+<area shape="rect" id="Node000001" title="Run an action using a caller&#45;owned polymorphic guard." alt="" coords="5,5,223,89"/>
+<area shape="rect" id="Node000002" href="$classSimpleStateMachine_1_1ActionGuardBase.html#a6b8cbe5022e803351569f4bbcf6ee80a" title="Decide whether the action may execute." alt="" coords="271,27,467,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,45,257,45,257,50,223,50"/>
+</map>

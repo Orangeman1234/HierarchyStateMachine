@@ -1,0 +1,5 @@
+<map id="HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::CallbackScope" name="HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::CallbackScope">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,177,241,356"/>
+<area shape="rect" id="Node000002" href="$classHierarchyStateMachine_1_1StateMachine.html" title="Hierarchical, synchronous state machine with one active state per region." alt="" coords="23,5,223,115"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,115,126,161,121,161,121,115"/>
+</map>

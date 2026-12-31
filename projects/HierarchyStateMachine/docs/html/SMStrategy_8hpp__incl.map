@@ -1,0 +1,5 @@
+<map id="SimpleStateMachine/include/SimpleStateMachine/SMStrategy.hpp" name="SimpleStateMachine/include/SimpleStateMachine/SMStrategy.hpp">
+<area shape="rect" id="Node000001" title="Provide the compatibility header for state strategies." alt="" coords="5,5,216,60"/>
+<area shape="rect" id="Node000002" href="$SMStrategyBase_8hpp.html" title="Define the state behavior strategy interface." alt="" coords="32,108,189,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,60,113,94,108,94,108,60"/>
+</map>

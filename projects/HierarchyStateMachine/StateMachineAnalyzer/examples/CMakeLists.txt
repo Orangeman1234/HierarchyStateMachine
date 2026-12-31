@@ -1,0 +1,5 @@
+add_executable(StateMachineAnalyzerExample main.cpp)
+target_link_libraries(StateMachineAnalyzerExample PRIVATE StateMachineAnalyzer::StateMachineAnalyzer)
+
+add_executable(StateMachineAnalyzerHierarchyExample hierarchy_main.cpp)
+target_link_libraries(StateMachineAnalyzerHierarchyExample PRIVATE StateMachineAnalyzer::Hierarchy)

@@ -1,0 +1,171 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HierarchyStateMachine: SimpleStateMachine::TraceSink クラス</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">HierarchyStateMachine<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespaceSimpleStateMachine.html">SimpleStateMachine</a></li><li class="navelem"><a class="el" href="classSimpleStateMachine_1_1TraceSink.html">TraceSink</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="classSimpleStateMachine_1_1TraceSink-members.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">SimpleStateMachine::TraceSink クラス<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Caller-owned sink for synchronous, non-throwing trace callbacks.  
+ <a href="classSimpleStateMachine_1_1TraceSink.html#details">[詳解]</a></p>
+
+<p><code>#include &lt;<a class="el" href="Trace_8hpp_source.html">Trace.hpp</a>&gt;</code></p>
+<div class="dynheader">
+SimpleStateMachine::TraceSink 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classSimpleStateMachine_1_1TraceSink__coll__graph.png" border="0" usemap="#aSimpleStateMachine_1_1TraceSink_coll__map" alt="Collaboration graph"/></div>
+<map name="aSimpleStateMachine_1_1TraceSink_coll__map" id="aSimpleStateMachine_1_1TraceSink_coll__map">
+<area shape="rect" title="Caller&#45;owned sink for synchronous, non&#45;throwing trace callbacks." alt="" coords="5,5,153,105"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a91668d1612ca57b0344b475f3f0f2fd8" id="r_a91668d1612ca57b0344b475f3f0f2fd8"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimpleStateMachine_1_1TraceSink.html#a91668d1612ca57b0344b475f3f0f2fd8">~TraceSink</a> ()=default</td></tr>
+<tr class="separator:a91668d1612ca57b0344b475f3f0f2fd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72f233ca06857a4e6a695e3fdcd7fd17" id="r_a72f233ca06857a4e6a695e3fdcd7fd17"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSimpleStateMachine_1_1TraceSink.html#a72f233ca06857a4e6a695e3fdcd7fd17">on_trace</a> (const <a class="el" href="structSimpleStateMachine_1_1TraceRecord.html">TraceRecord</a> &amp;record) noexcept=0</td></tr>
+<tr class="memdesc:a72f233ca06857a4e6a695e3fdcd7fd17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Observe a record; the reference is valid only during this call.  <br /></td></tr>
+<tr class="separator:a72f233ca06857a4e6a695e3fdcd7fd17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><p>Caller-owned sink for synchronous, non-throwing trace callbacks. </p>
+<p>The sink must outlive its registration and must not re-enter the machine. A callback must handle its own output errors without throwing. </p>
+</div><h2 class="groupheader">構築子と解体子</h2>
+<a id="a91668d1612ca57b0344b475f3f0f2fd8" name="a91668d1612ca57b0344b475f3f0f2fd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91668d1612ca57b0344b475f3f0f2fd8">&#9670;&#160;</a></span>~TraceSink()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual SimpleStateMachine::TraceSink::~TraceSink </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="a72f233ca06857a4e6a695e3fdcd7fd17" name="a72f233ca06857a4e6a695e3fdcd7fd17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72f233ca06857a4e6a695e3fdcd7fd17">&#9670;&#160;</a></span>on_trace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void SimpleStateMachine::TraceSink::on_trace </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structSimpleStateMachine_1_1TraceRecord.html">TraceRecord</a> &amp;&#160;</td>
+          <td class="paramname"><em>record</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Observe a record; the reference is valid only during this call. </p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>SimpleStateMachine/include/SimpleStateMachine/<a class="el" href="Trace_8hpp_source.html">Trace.hpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+構築:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

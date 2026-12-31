@@ -1,0 +1,8 @@
+add_executable(HierarchyStateMachineTests test_main.cpp)
+target_link_libraries(HierarchyStateMachineTests PRIVATE HierarchyStateMachineCore::HierarchyStateMachineCore)
+if(MSVC)
+    target_compile_options(HierarchyStateMachineTests PRIVATE /W4 /utf-8)
+else()
+    target_compile_options(HierarchyStateMachineTests PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+add_test(NAME HierarchyStateMachineTests COMMAND HierarchyStateMachineTests)

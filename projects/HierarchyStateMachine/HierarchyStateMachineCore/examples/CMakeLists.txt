@@ -1,0 +1,2 @@
+add_executable(HierarchyStateMachineExample main.cpp)
+target_link_libraries(HierarchyStateMachineExample PRIVATE HierarchyStateMachineCore::HierarchyStateMachineCore)

@@ -1,0 +1,3 @@
+<map id="SimpleStateMachine::Always" name="SimpleStateMachine::Always">
+<area shape="rect" id="Node000001" title="Default guard, which always permits a transition or action." alt="" coords="5,5,153,85"/>
+</map>

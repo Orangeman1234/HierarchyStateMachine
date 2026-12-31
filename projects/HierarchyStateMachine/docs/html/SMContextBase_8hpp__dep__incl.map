@@ -1,0 +1,14 @@
+<map id="SimpleStateMachine/include/SimpleStateMachine/SMContextBase.hpp" name="SimpleStateMachine/include/SimpleStateMachine/SMContextBase.hpp">
+<area shape="rect" id="Node000001" title="Define the non&#45;owning shared context base." alt="" coords="123,5,333,60"/>
+<area shape="rect" id="Node000002" href="$SMContext_8hpp.html" title="Provide the compatibility header for shared contexts." alt="" coords="5,108,216,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,71,143,110,140,106,185,67"/>
+<area shape="rect" id="Node000003" href="$StateMachine_8hpp.html" title="Define the flat state machine implementation." alt="" coords="240,108,451,163"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="271,67,316,106,313,110,268,71"/>
+<area shape="rect" id="Node000004" href="$HierarchyStateMachine_8hpp.html" title="Define the hierarchical state machine and its transitions." alt="" coords="105,211,335,265"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="303,174,254,213,251,208,300,169"/>
+<area shape="rect" id="Node000006" href="$StateMachineAnalyzer_8hpp.html" title="Describe flat state machines as tables and diagrams." alt="" coords="359,211,582,265"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="391,169,440,208,436,213,387,174"/>
+<area shape="rect" id="Node000005" href="$HierarchyStateMachineAnalyzer_8hpp.html" title="Describe hierarchical state machines as reports and diagrams." alt="" coords="214,313,477,368"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="265,272,314,311,311,315,262,276"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="429,276,380,315,376,311,425,272"/>
+</map>

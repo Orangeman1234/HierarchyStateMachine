@@ -1,0 +1,11 @@
+add_executable(SimpleStateMachineTests test_main.cpp)
+target_link_libraries(SimpleStateMachineTests PRIVATE SimpleStateMachine::SimpleStateMachine)
+if(MSVC)
+    target_compile_options(SimpleStateMachineTests PRIVATE /W4)
+else()
+    target_compile_options(SimpleStateMachineTests PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+add_test(NAME SimpleStateMachineTests COMMAND SimpleStateMachineTests)
+
+add_executable(SimpleStateMachineMyTest mytest_main.cpp)
+target_link_libraries(SimpleStateMachineMyTest PRIVATE SimpleStateMachine::SimpleStateMachine)

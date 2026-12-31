@@ -1,0 +1,10 @@
+<map id="SimpleStateMachine/include/SimpleStateMachine/StateMachine.hpp" name="SimpleStateMachine/include/SimpleStateMachine/StateMachine.hpp">
+<area shape="rect" id="Node000001" title="Define the flat state machine implementation." alt="" coords="140,5,351,60"/>
+<area shape="rect" id="Node000002" href="$HierarchyStateMachine_8hpp.html" title="Define the hierarchical state machine and its transitions." alt="" coords="5,108,235,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,71,154,110,151,106,200,67"/>
+<area shape="rect" id="Node000004" href="$StateMachineAnalyzer_8hpp.html" title="Describe flat state machines as tables and diagrams." alt="" coords="259,108,482,163"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="291,67,340,106,336,110,287,71"/>
+<area shape="rect" id="Node000003" href="$HierarchyStateMachineAnalyzer_8hpp.html" title="Describe hierarchical state machines as reports and diagrams." alt="" coords="114,211,377,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="165,169,214,208,211,213,162,174"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="329,174,280,213,276,208,325,169"/>
+</map>

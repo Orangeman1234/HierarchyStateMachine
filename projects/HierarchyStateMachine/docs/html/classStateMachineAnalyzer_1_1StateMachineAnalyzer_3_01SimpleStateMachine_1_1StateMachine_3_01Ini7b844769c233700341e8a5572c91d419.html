@@ -1,0 +1,614 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HierarchyStateMachine: StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt; クラステンプレート</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">HierarchyStateMachine<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespaceStateMachineAnalyzer.html">StateMachineAnalyzer</a></li><li class="navelem"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html">StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#pub-methods">公開メンバ関数</a> &#124;
+<a href="#pub-static-attribs">静的公開変数類</a> &#124;
+<a href="#pri-types">非公開型</a> &#124;
+<a href="#pri-static-methods">静的非公開メンバ関数</a> &#124;
+<a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini159dab1662b3b6559916dd53003b561c.html">全メンバ一覧</a>  </div>
+  <div class="headertitle"><div class="title">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt; クラステンプレート</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Analyzer implementation for state and transition tuples.  
+ <a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#details">[詳解]</a></p>
+
+<p><code>#include &lt;<a class="el" href="StateMachineAnalyzer_8hpp_source.html">StateMachineAnalyzer.hpp</a>&gt;</code></p>
+<div class="dynheader">
+StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt; 連携図</div>
+<div class="dyncontent">
+<div class="center"><img src="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Inidee9c1ba5cbd88d0d29649e86ce23c44.png" border="0" usemap="#aStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_01std_1_1tuple_3_01Transitions_8_8_8_01_4_00_01Context_01_4_01_4_coll__map" alt="Collaboration graph"/></div>
+<map name="aStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_01std_1_1tuple_3_01Transitions_8_8_8_01_4_00_01Context_01_4_01_4_coll__map" id="aStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_01std_1_1tuple_3_01Transitions_8_8_8_01_4_00_01Context_01_4_01_4_coll__map">
+<area shape="rect" title="Analyzer implementation for state and transition tuples." alt="" coords="5,5,265,304"/>
+</map>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01In3ff90ab7b6ac215336e6b7d05b649da2.html">Labels</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">User-provided labels in the order of the machine's type tuples.  <a href="structStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01In3ff90ab7b6ac215336e6b7d05b649da2.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a0b734620c2e516d4a9854a5f9c915256" id="r_a0b734620c2e516d4a9854a5f9c915256"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a0b734620c2e516d4a9854a5f9c915256">StateMachineAnalyzer</a> (const <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a2b5a02d49360508bbc091460fa0e744e">Machine</a> &amp;machine) noexcept</td></tr>
+<tr class="memdesc:a0b734620c2e516d4a9854a5f9c915256"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select a machine definition for analysis.  <br /></td></tr>
+<tr class="separator:a0b734620c2e516d4a9854a5f9c915256"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7238a81363d9570790c3d51e96dfc25a" id="r_a7238a81363d9570790c3d51e96dfc25a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a7238a81363d9570790c3d51e96dfc25a">write_transition_table</a> (std::ostream &amp;out, const Labels &amp;labels={}) const</td></tr>
+<tr class="memdesc:a7238a81363d9570790c3d51e96dfc25a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a Markdown transition table.  <br /></td></tr>
+<tr class="separator:a7238a81363d9570790c3d51e96dfc25a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6e9b6aeef086a6c6b945af53d2da4564" id="r_a6e9b6aeef086a6c6b945af53d2da4564"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a6e9b6aeef086a6c6b945af53d2da4564">write_mermaid</a> (std::ostream &amp;out, const Labels &amp;labels={}) const</td></tr>
+<tr class="memdesc:a6e9b6aeef086a6c6b945af53d2da4564"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write Mermaid stateDiagram-v2 source.  <br /></td></tr>
+<tr class="separator:a6e9b6aeef086a6c6b945af53d2da4564"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:a11fb6ac2de665053a0327550a3fa7fe2" id="r_a11fb6ac2de665053a0327550a3fa7fe2"><td class="memItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a11fb6ac2de665053a0327550a3fa7fe2">state_count</a> = sizeof...(States)</td></tr>
+<tr class="memdesc:a11fb6ac2de665053a0327550a3fa7fe2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of defined states.  <br /></td></tr>
+<tr class="separator:a11fb6ac2de665053a0327550a3fa7fe2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3d7e0549b68890aa2f31146b652bb69" id="r_ac3d7e0549b68890aa2f31146b652bb69"><td class="memItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#ac3d7e0549b68890aa2f31146b652bb69">transition_count</a> = sizeof...(Transitions)</td></tr>
+<tr class="memdesc:ac3d7e0549b68890aa2f31146b652bb69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of transitions.  <br /></td></tr>
+<tr class="separator:ac3d7e0549b68890aa2f31146b652bb69"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-types" name="pri-types"></a>
+非公開型</h2></td></tr>
+<tr class="memitem:a2b5a02d49360508bbc091460fa0e744e" id="r_a2b5a02d49360508bbc091460fa0e744e"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a2b5a02d49360508bbc091460fa0e744e">Machine</a> = <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;</td></tr>
+<tr class="separator:a2b5a02d49360508bbc091460fa0e744e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+静的非公開メンバ関数</h2></td></tr>
+<tr class="memitem:a406a57c68232aea5289e33cc5fdb0c12" id="r_a406a57c68232aea5289e33cc5fdb0c12"><td class="memItemLeft" align="right" valign="top">static Labels&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a406a57c68232aea5289e33cc5fdb0c12">resolve</a> (Labels labels)</td></tr>
+<tr class="separator:a406a57c68232aea5289e33cc5fdb0c12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09299cc5b016ea7089a3660b6a22f372" id="r_a09299cc5b016ea7089a3660b6a22f372"><td class="memTemplParams" colspan="2">template&lt;std::size_t... Indices&gt; </td></tr>
+<tr class="memitem:a09299cc5b016ea7089a3660b6a22f372"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a09299cc5b016ea7089a3660b6a22f372">write_rows</a> (std::ostream &amp;out, const Labels &amp;labels, std::index_sequence&lt; Indices... &gt;)</td></tr>
+<tr class="separator:a09299cc5b016ea7089a3660b6a22f372"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1a2a578509dc3f73eeeb42d379b0804" id="r_af1a2a578509dc3f73eeeb42d379b0804"><td class="memTemplParams" colspan="2">template&lt;std::size_t Index, typename Transition &gt; </td></tr>
+<tr class="memitem:af1a2a578509dc3f73eeeb42d379b0804"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#af1a2a578509dc3f73eeeb42d379b0804">write_row</a> (std::ostream &amp;out, const Labels &amp;labels)</td></tr>
+<tr class="separator:af1a2a578509dc3f73eeeb42d379b0804"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3e8adf942fd34882baf4f11fdc76469" id="r_ae3e8adf942fd34882baf4f11fdc76469"><td class="memTemplParams" colspan="2">template&lt;std::size_t... Indices&gt; </td></tr>
+<tr class="memitem:ae3e8adf942fd34882baf4f11fdc76469"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#ae3e8adf942fd34882baf4f11fdc76469">write_edges</a> (std::ostream &amp;out, const Labels &amp;labels, std::index_sequence&lt; Indices... &gt;)</td></tr>
+<tr class="separator:ae3e8adf942fd34882baf4f11fdc76469"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae0106d2923880c9521287fc1abc09a3" id="r_aae0106d2923880c9521287fc1abc09a3"><td class="memTemplParams" colspan="2">template&lt;std::size_t Index, typename Transition &gt; </td></tr>
+<tr class="memitem:aae0106d2923880c9521287fc1abc09a3"><td class="memTemplItemLeft" align="right" valign="top">static void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#aae0106d2923880c9521287fc1abc09a3">write_edge</a> (std::ostream &amp;out, const Labels &amp;labels)</td></tr>
+<tr class="separator:aae0106d2923880c9521287fc1abc09a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename Initial, typename Context, typename... States, typename... Transitions&gt;<br />
+class StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;</div><p>Analyzer implementation for state and transition tuples. </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Initial</td><td>Initial state type. </td></tr>
+    <tr><td class="paramname">Context</td><td>Shared context type, or void. </td></tr>
+    <tr><td class="paramname">States</td><td>State types in declaration order. </td></tr>
+    <tr><td class="paramname">Transitions</td><td>Transition types in declaration order. </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><h2 class="groupheader">型定義メンバ詳解</h2>
+<a id="a2b5a02d49360508bbc091460fa0e744e" name="a2b5a02d49360508bbc091460fa0e744e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b5a02d49360508bbc091460fa0e744e">&#9670;&#160;</a></span>Machine</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::Machine =  <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt;States...&gt;, std::tuple&lt;Transitions...&gt;, Context&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">構築子と解体子</h2>
+<a id="a0b734620c2e516d4a9854a5f9c915256" name="a0b734620c2e516d4a9854a5f9c915256"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b734620c2e516d4a9854a5f9c915256">&#9670;&#160;</a></span>StateMachineAnalyzer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::StateMachineAnalyzer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a2b5a02d49360508bbc091460fa0e744e">Machine</a> &amp;&#160;</td>
+          <td class="paramname"><em>machine</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Select a machine definition for analysis. </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">machine</td><td>Machine whose static type defines the table; it is not retained. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="a406a57c68232aea5289e33cc5fdb0c12" name="a406a57c68232aea5289e33cc5fdb0c12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a406a57c68232aea5289e33cc5fdb0c12">&#9670;&#160;</a></span>resolve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static Labels <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::resolve </td>
+          <td>(</td>
+          <td class="paramtype">Labels&#160;</td>
+          <td class="paramname"><em>labels</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aae0106d2923880c9521287fc1abc09a3" name="aae0106d2923880c9521287fc1abc09a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae0106d2923880c9521287fc1abc09a3">&#9670;&#160;</a></span>write_edge()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<div class="memtemplate">
+template&lt;std::size_t Index, typename Transition &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_edge </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Labels &amp;&#160;</td>
+          <td class="paramname"><em>labels</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_aae0106d2923880c9521287fc1abc09a3_cgraph.png" border="0" usemap="#aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_aae0106d2923880c9521287fc1abc09a3_cgraph" alt=""/></div>
+<map name="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_aae0106d2923880c9521287fc1abc09a3_cgraph" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_aae0106d2923880c9521287fc1abc09a3_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,273,104"/>
+<area shape="rect" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557" title=" " alt="" coords="321,35,489,75"/>
+<area shape="poly" title=" " alt="" coords="273,52,308,52,308,57,273,57"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae3e8adf942fd34882baf4f11fdc76469" name="ae3e8adf942fd34882baf4f11fdc76469"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3e8adf942fd34882baf4f11fdc76469">&#9670;&#160;</a></span>write_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<div class="memtemplate">
+template&lt;std::size_t... Indices&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_edges </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Labels &amp;&#160;</td>
+          <td class="paramname"><em>labels</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::index_sequence&lt; Indices... &gt;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6e9b6aeef086a6c6b945af53d2da4564" name="a6e9b6aeef086a6c6b945af53d2da4564"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e9b6aeef086a6c6b945af53d2da4564">&#9670;&#160;</a></span>write_mermaid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_mermaid </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Labels &amp;&#160;</td>
+          <td class="paramname"><em>labels</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write Mermaid stateDiagram-v2 source. </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">out</td><td>Destination stream. </td></tr>
+    <tr><td class="paramname">labels</td><td>Optional labels; empty entries use type names. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>例外</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If resolved labels are ambiguous or unsupported. </td></tr>
+    <tr><td class="paramname">std::ios_base::failure</td><td>If writing fails. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af1a2a578509dc3f73eeeb42d379b0804" name="af1a2a578509dc3f73eeeb42d379b0804"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1a2a578509dc3f73eeeb42d379b0804">&#9670;&#160;</a></span>write_row()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<div class="memtemplate">
+template&lt;std::size_t Index, typename Transition &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_row </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Labels &amp;&#160;</td>
+          <td class="paramname"><em>labels</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_af1a2a578509dc3f73eeeb42d379b0804_cgraph.png" border="0" usemap="#aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_af1a2a578509dc3f73eeeb42d379b0804_cgraph" alt=""/></div>
+<map name="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_af1a2a578509dc3f73eeeb42d379b0804_cgraph" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_af1a2a578509dc3f73eeeb42d379b0804_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,273,104"/>
+<area shape="rect" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557" title=" " alt="" coords="321,35,489,75"/>
+<area shape="poly" title=" " alt="" coords="273,52,308,52,308,57,273,57"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a09299cc5b016ea7089a3660b6a22f372" name="a09299cc5b016ea7089a3660b6a22f372"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09299cc5b016ea7089a3660b6a22f372">&#9670;&#160;</a></span>write_rows()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<div class="memtemplate">
+template&lt;std::size_t... Indices&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_rows </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Labels &amp;&#160;</td>
+          <td class="paramname"><em>labels</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::index_sequence&lt; Indices... &gt;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7238a81363d9570790c3d51e96dfc25a" name="a7238a81363d9570790c3d51e96dfc25a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7238a81363d9570790c3d51e96dfc25a">&#9670;&#160;</a></span>write_transition_table()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_transition_table </td>
+          <td>(</td>
+          <td class="paramtype">std::ostream &amp;&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Labels &amp;&#160;</td>
+          <td class="paramname"><em>labels</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write a Markdown transition table. </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">out</td><td>Destination stream. </td></tr>
+    <tr><td class="paramname">labels</td><td>Optional labels; empty entries use type names. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>例外</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>If resolved labels are ambiguous or unsupported. </td></tr>
+    <tr><td class="paramname">std::ios_base::failure</td><td>If writing fails. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">メンバ詳解</h2>
+<a id="a11fb6ac2de665053a0327550a3fa7fe2" name="a11fb6ac2de665053a0327550a3fa7fe2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11fb6ac2de665053a0327550a3fa7fe2">&#9670;&#160;</a></span>state_count</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::size_t <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::state_count = sizeof...(States)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Number of defined states. </p>
+
+</div>
+</div>
+<a id="ac3d7e0549b68890aa2f31146b652bb69" name="ac3d7e0549b68890aa2f31146b652bb69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3d7e0549b68890aa2f31146b652bb69">&#9670;&#160;</a></span>transition_count</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Initial , typename Context , typename... States, typename... Transitions&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::size_t <a class="el" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a>&lt; <a class="el" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::transition_count = sizeof...(Transitions)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Number of transitions. </p>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>StateMachineAnalyzer/include/StateMachineAnalyzer/<a class="el" href="StateMachineAnalyzer_8hpp_source.html">StateMachineAnalyzer.hpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+構築:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

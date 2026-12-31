@@ -1,0 +1,15 @@
+PROJECT_NAME           = SimpleStateMachine
+PROJECT_NUMBER         = 0.1.0
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = English
+ALIASES                = "license=\par License:"
+INPUT                  = include README.md
+USE_MDFILE_AS_MAINPAGE = README.md
+FILE_PATTERNS          = *.hpp *.md
+RECURSIVE              = YES
+EXCLUDE_SYMBOLS        = SimpleStateMachine::detail*
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = YES

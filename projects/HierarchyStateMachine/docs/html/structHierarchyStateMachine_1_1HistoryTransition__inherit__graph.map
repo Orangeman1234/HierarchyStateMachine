@@ -1,0 +1,5 @@
+<map id="HierarchyStateMachine::HistoryTransition&lt; Source, Event, Target, Mode, Guard &gt;" name="HierarchyStateMachine::HistoryTransition&lt; Source, Event, Target, Mode, Guard &gt;">
+<area shape="rect" id="Node000001" title="An external transition restoring a composite state&#39;s history." alt="" coords="19,148,186,257"/>
+<area shape="rect" id="Node000002" href="$structSimpleStateMachine_1_1Transition.html" title="A transition selected by its source state and exact event type." alt="" coords="5,5,200,100"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,114,105,148,100,148,100,114"/>
+</map>

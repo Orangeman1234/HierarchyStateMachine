@@ -1,0 +1,5 @@
+<map id="クラス階層図" name="クラス階層図">
+<area shape="rect" id="Node000000" href="$structSimpleStateMachine_1_1Transition.html" title="A transition selected by its source state and exact event type." alt="" coords="5,13,208,67"/>
+<area shape="rect" id="Node000001" href="$structHierarchyStateMachine_1_1HistoryTransition.html" title="An external transition restoring a composite state&#39;s history." alt="" coords="256,5,431,75"/>
+<area shape="poly" id="edge2_Node000000_Node000001" title=" " alt="" coords="222,37,256,37,256,43,222,43"/>
+</map>

@@ -1,0 +1,348 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HierarchyStateMachine: SimpleStateMachine::detail 名前空間</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">HierarchyStateMachine<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespaceSimpleStateMachine.html">SimpleStateMachine</a></li><li class="navelem"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html">detail</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#typedef-members">型定義</a> &#124;
+<a href="#func-members">関数</a> &#124;
+<a href="#var-members">変数</a>  </div>
+  <div class="headertitle"><div class="title">SimpleStateMachine::detail 名前空間</div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSimpleStateMachine_1_1detail_1_1EmptyGuardSlot.html">EmptyGuardSlot</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSimpleStateMachine_1_1detail_1_1UniqueTypes.html">UniqueTypes</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structSimpleStateMachine_1_1detail_1_1UniqueTypes_3_01First_00_01Rest_8_8_8_01_4.html">UniqueTypes&lt; First, Rest... &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+型定義</h2></td></tr>
+<tr class="memitem:a23991a6564f1f7c1555304c093a41f26" id="r_a23991a6564f1f7c1555304c093a41f26"><td class="memTemplParams" colspan="2">template&lt;typename TransitionType , typename Context &gt; </td></tr>
+<tr class="memitem:a23991a6564f1f7c1555304c093a41f26"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a23991a6564f1f7c1555304c093a41f26">TransitionGuardInterface</a> = <a class="el" href="classSimpleStateMachine_1_1TransitionGuardBase.html">TransitionGuardBase</a>&lt; typename TransitionType::source, typename TransitionType::event, typename TransitionType::target, Context &gt;</td></tr>
+<tr class="separator:a23991a6564f1f7c1555304c093a41f26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09799dac9ca8e25c244b0191eda0bcae" id="r_a09799dac9ca8e25c244b0191eda0bcae"><td class="memTemplParams" colspan="2">template&lt;typename TransitionType , typename Context &gt; </td></tr>
+<tr class="memitem:a09799dac9ca8e25c244b0191eda0bcae"><td class="memTemplItemLeft" align="right" valign="top">using&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a09799dac9ca8e25c244b0191eda0bcae">GuardSlot</a> = std::conditional_t&lt; <a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a4294f2ef42ec5409f6c5befaf2b41f21">has_bound_guard</a>&lt; TransitionType, Context &gt;, const typename TransitionType::guard *, <a class="el" href="structSimpleStateMachine_1_1detail_1_1EmptyGuardSlot.html">EmptyGuardSlot</a> &gt;</td></tr>
+<tr class="separator:a09799dac9ca8e25c244b0191eda0bcae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+関数</h2></td></tr>
+<tr class="memitem:a0b7c1a17bde76280b2b95d090bba9dbc" id="r_a0b7c1a17bde76280b2b95d090bba9dbc"><td class="memTemplParams" colspan="2">template&lt;typename Guard , typename TransitionType , typename Context &gt; </td></tr>
+<tr class="memitem:a0b7c1a17bde76280b2b95d090bba9dbc"><td class="memTemplItemLeft" align="right" valign="top">consteval bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a0b7c1a17bde76280b2b95d090bba9dbc">valid_guard</a> ()</td></tr>
+<tr class="separator:a0b7c1a17bde76280b2b95d090bba9dbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad604c45274b8cfae11e9a3a9194945ba" id="r_ad604c45274b8cfae11e9a3a9194945ba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#ad604c45274b8cfae11e9a3a9194945ba">emit_trace</a> (<a class="el" href="classSimpleStateMachine_1_1TraceSink.html">TraceSink</a> *sink, bool &amp;busy, const <a class="el" href="structSimpleStateMachine_1_1TraceRecord.html">TraceRecord</a> &amp;record) noexcept</td></tr>
+<tr class="separator:ad604c45274b8cfae11e9a3a9194945ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2807aec1440cade0c77497aad6611da" id="r_ab2807aec1440cade0c77497aad6611da"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:ab2807aec1440cade0c77497aad6611da"><td class="memTemplItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#ab2807aec1440cade0c77497aad6611da">compiler_type_name</a> ()</td></tr>
+<tr class="separator:ab2807aec1440cade0c77497aad6611da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a588dcc7d3edfb1a3ac0f6a4b39c72550" id="r_a588dcc7d3edfb1a3ac0f6a4b39c72550"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Types&gt; </td></tr>
+<tr class="memitem:a588dcc7d3edfb1a3ac0f6a4b39c72550"><td class="memTemplItemLeft" align="right" valign="top">consteval std::size_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a588dcc7d3edfb1a3ac0f6a4b39c72550">trace_type_index</a> ()</td></tr>
+<tr class="separator:a588dcc7d3edfb1a3ac0f6a4b39c72550"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:af32fb15d058ad6082dc71829c28a1fee" id="r_af32fb15d058ad6082dc71829c28a1fee"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Types&gt; </td></tr>
+<tr class="memitem:af32fb15d058ad6082dc71829c28a1fee"><td class="memTemplItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#af32fb15d058ad6082dc71829c28a1fee">contains</a> = (std::same_as&lt;T, Types&gt; || ...)</td></tr>
+<tr class="separator:af32fb15d058ad6082dc71829c28a1fee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4294f2ef42ec5409f6c5befaf2b41f21" id="r_a4294f2ef42ec5409f6c5befaf2b41f21"><td class="memTemplParams" colspan="2">template&lt;typename TransitionType , typename Context &gt; </td></tr>
+<tr class="memitem:a4294f2ef42ec5409f6c5befaf2b41f21"><td class="memTemplItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a4294f2ef42ec5409f6c5befaf2b41f21">has_bound_guard</a></td></tr>
+<tr class="separator:a4294f2ef42ec5409f6c5befaf2b41f21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">型定義詳解</h2>
+<a id="a09799dac9ca8e25c244b0191eda0bcae" name="a09799dac9ca8e25c244b0191eda0bcae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09799dac9ca8e25c244b0191eda0bcae">&#9670;&#160;</a></span>GuardSlot</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TransitionType , typename Context &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a09799dac9ca8e25c244b0191eda0bcae">SimpleStateMachine::detail::GuardSlot</a> = typedef std::conditional_t&lt;<a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a4294f2ef42ec5409f6c5befaf2b41f21">has_bound_guard</a>&lt;TransitionType, Context&gt;, const typename TransitionType::guard*, <a class="el" href="structSimpleStateMachine_1_1detail_1_1EmptyGuardSlot.html">EmptyGuardSlot</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a23991a6564f1f7c1555304c093a41f26" name="a23991a6564f1f7c1555304c093a41f26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23991a6564f1f7c1555304c093a41f26">&#9670;&#160;</a></span>TransitionGuardInterface</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TransitionType , typename Context &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="namespaceSimpleStateMachine_1_1detail.html#a23991a6564f1f7c1555304c093a41f26">SimpleStateMachine::detail::TransitionGuardInterface</a> = typedef <a class="el" href="classSimpleStateMachine_1_1TransitionGuardBase.html">TransitionGuardBase</a>&lt;typename TransitionType::source, typename TransitionType::event, typename TransitionType::target, Context&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">関数詳解</h2>
+<a id="ab2807aec1440cade0c77497aad6611da" name="ab2807aec1440cade0c77497aad6611da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2807aec1440cade0c77497aad6611da">&#9670;&#160;</a></span>compiler_type_name()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::string_view SimpleStateMachine::detail::compiler_type_name </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad604c45274b8cfae11e9a3a9194945ba" name="ad604c45274b8cfae11e9a3a9194945ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad604c45274b8cfae11e9a3a9194945ba">&#9670;&#160;</a></span>emit_trace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SimpleStateMachine::detail::emit_trace </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classSimpleStateMachine_1_1TraceSink.html">TraceSink</a> *&#160;</td>
+          <td class="paramname"><em>sink</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>busy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structSimpleStateMachine_1_1TraceRecord.html">TraceRecord</a> &amp;&#160;</td>
+          <td class="paramname"><em>record</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceSimpleStateMachine_1_1detail_ad604c45274b8cfae11e9a3a9194945ba_icgraph.png" border="0" usemap="#anamespaceSimpleStateMachine_1_1detail_ad604c45274b8cfae11e9a3a9194945ba_icgraph" alt=""/></div>
+<map name="anamespaceSimpleStateMachine_1_1detail_ad604c45274b8cfae11e9a3a9194945ba_icgraph" id="anamespaceSimpleStateMachine_1_1detail_ad604c45274b8cfae11e9a3a9194945ba_icgraph">
+<area shape="rect" title=" " alt="" coords="297,93,453,133"/>
+<area shape="rect" href="classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_00e94b6f9e4ec2c39b7e6181735f53baf8.html#a80e5ef126680957e60a24ea6b809ee0e" title=" " alt="" coords="5,5,249,104"/>
+<area shape="poly" title=" " alt="" coords="283,94,249,86,250,81,285,89"/>
+<area shape="rect" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html#aa84cff6601891c42866277d6ab6a4986" title=" " alt="" coords="26,129,229,213"/>
+<area shape="poly" title=" " alt="" coords="284,137,229,150,228,145,283,132"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a588dcc7d3edfb1a3ac0f6a4b39c72550" name="a588dcc7d3edfb1a3ac0f6a4b39c72550"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a588dcc7d3edfb1a3ac0f6a4b39c72550">&#9670;&#160;</a></span>trace_type_index()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename... Types&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">consteval std::size_t SimpleStateMachine::detail::trace_type_index </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="namespaceSimpleStateMachine_1_1detail_a588dcc7d3edfb1a3ac0f6a4b39c72550_icgraph.png" border="0" usemap="#anamespaceSimpleStateMachine_1_1detail_a588dcc7d3edfb1a3ac0f6a4b39c72550_icgraph" alt=""/></div>
+<map name="anamespaceSimpleStateMachine_1_1detail_a588dcc7d3edfb1a3ac0f6a4b39c72550_icgraph" id="anamespaceSimpleStateMachine_1_1detail_a588dcc7d3edfb1a3ac0f6a4b39c72550_icgraph">
+<area shape="rect" title=" " alt="" coords="307,82,493,122"/>
+<area shape="rect" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html#a4f992b16624d914148dc29d19064ce51" title=" " alt="" coords="31,5,233,89"/>
+<area shape="poly" title=" " alt="" coords="293,83,233,71,234,65,294,78"/>
+<area shape="rect" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html#ae52331d3fc6dd1e2e86af6fa9f905d00" title=" " alt="" coords="5,113,259,197"/>
+<area shape="poly" title=" " alt="" coords="294,126,259,133,258,127,293,121"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0b7c1a17bde76280b2b95d090bba9dbc" name="a0b7c1a17bde76280b2b95d090bba9dbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b7c1a17bde76280b2b95d090bba9dbc">&#9670;&#160;</a></span>valid_guard()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Guard , typename TransitionType , typename Context &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">consteval bool SimpleStateMachine::detail::valid_guard </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">変数詳解</h2>
+<a id="af32fb15d058ad6082dc71829c28a1fee" name="af32fb15d058ad6082dc71829c28a1fee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af32fb15d058ad6082dc71829c28a1fee">&#9670;&#160;</a></span>contains</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T , typename... Types&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr bool SimpleStateMachine::detail::contains = (std::same_as&lt;T, Types&gt; || ...)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4294f2ef42ec5409f6c5befaf2b41f21" name="a4294f2ef42ec5409f6c5befaf2b41f21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4294f2ef42ec5409f6c5befaf2b41f21">&#9670;&#160;</a></span>has_bound_guard</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename TransitionType , typename Context &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr bool SimpleStateMachine::detail::has_bound_guard</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>初期値:</b><div class="fragment"><div class="line">=</div>
+<div class="line">    std::same_as&lt;typename TransitionType::guard, TransitionGuardInterface&lt;TransitionType, Context&gt;&gt;</div>
+</div><!-- fragment -->
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+構築:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

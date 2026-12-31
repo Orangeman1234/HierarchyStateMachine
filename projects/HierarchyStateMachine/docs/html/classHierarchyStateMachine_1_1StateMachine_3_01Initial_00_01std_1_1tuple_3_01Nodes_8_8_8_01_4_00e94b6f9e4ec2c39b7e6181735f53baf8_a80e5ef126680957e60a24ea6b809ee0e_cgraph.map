@@ -1,0 +1,5 @@
+<map id="HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::emit" name="HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::emit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,249,104"/>
+<area shape="rect" id="Node000002" href="$namespaceSimpleStateMachine_1_1detail.html#ad604c45274b8cfae11e9a3a9194945ba" title=" " alt="" coords="297,35,453,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="250,52,284,52,284,57,250,57"/>
+</map>

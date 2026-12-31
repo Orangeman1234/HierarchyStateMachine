@@ -1,0 +1,5 @@
+<map id="SimpleStateMachine::StateBase" name="SimpleStateMachine::StateBase">
+<area shape="rect" id="Node000001" title="Base class for states and their entry and exit callbacks." alt="" coords="15,5,163,125"/>
+<area shape="rect" id="Node000002" href="$classHierarchyStateMachine_1_1HierarchicalStateBase.html" title="A state with an explicitly invoked action." alt="" coords="5,173,172,253"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,139,91,173,86,173,86,139"/>
+</map>

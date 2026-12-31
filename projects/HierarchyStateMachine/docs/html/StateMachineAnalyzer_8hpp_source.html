@@ -1,0 +1,410 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HierarchyStateMachine: StateMachineAnalyzer/include/StateMachineAnalyzer/StateMachineAnalyzer.hpp ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">HierarchyStateMachine<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_84b6331b1f67edc93c3fa2b2b5279628.html">StateMachineAnalyzer</a></li><li class="navelem"><a class="el" href="dir_fada390cb4d511f5eb2153276bd1ca09.html">include</a></li><li class="navelem"><a class="el" href="dir_89e0ab6b1209e530f576770e9382b8ac.html">StateMachineAnalyzer</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">StateMachineAnalyzer.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="StateMachineAnalyzer_8hpp.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#include &lt;<a class="code" href="StateMachine_8hpp.html">SimpleStateMachine/StateMachine.hpp</a>&gt;</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &lt;array&gt;</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &lt;ios&gt;</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &lt;ostream&gt;</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &lt;string_view&gt;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &lt;tuple&gt;</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceStateMachineAnalyzer.html">StateMachineAnalyzer</a> {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="foldopen" id="foldopen00049" data-start="{" data-end="};">
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1TransitionLabels.html">   49</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structStateMachineAnalyzer_1_1TransitionLabels.html">TransitionLabels</a> {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1TransitionLabels.html#ab68d73fc9c7ae25f0e72866e07817354">   50</a></span>    std::string_view <a class="code hl_variable" href="structStateMachineAnalyzer_1_1TransitionLabels.html#ab68d73fc9c7ae25f0e72866e07817354">event</a>; </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1TransitionLabels.html#abbeea74bd56dc1b7418d8e69cefe9036">   51</a></span>    std::string_view <a class="code hl_variable" href="structStateMachineAnalyzer_1_1TransitionLabels.html#abbeea74bd56dc1b7418d8e69cefe9036">guard</a>; </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1TransitionLabels.html#a346e1a3834cb9df1e96acb32d4e34e9e">   52</a></span>    std::string_view <a class="code hl_variable" href="structStateMachineAnalyzer_1_1TransitionLabels.html#a346e1a3834cb9df1e96acb32d4e34e9e">action</a>{}; </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>};</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keyword">namespace </span>detail {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="namespaceStateMachineAnalyzer_1_1detail.html#a11d86e3509fd76390301b3a4e957d4cf">   58</a></span><span class="keyword">constexpr</span> std::string_view <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a11d86e3509fd76390301b3a4e957d4cf">type_name</a>()</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>{</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">const</span> <span class="keyword">auto</span> name = SimpleStateMachine::detail::compiler_type_name&lt;T&gt;();</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">if</span> (name.empty()) {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    }</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    std::size_t scope_start = 0;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    std::size_t name_end = name.size();</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    std::size_t depth = 0;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordflow">for</span> (std::size_t index = 0; index &lt; name.size(); ++index) {</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordflow">if</span> (name[index] == <span class="charliteral">&#39;&lt;&#39;</span>) {</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>            <span class="keywordflow">if</span> (depth == 0) {</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>                name_end = index;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>            }</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>            ++depth;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (name[index] == <span class="charliteral">&#39;&gt;&#39;</span>) {</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            <span class="keywordflow">if</span> (depth == 0) {</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>                <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            }</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>            --depth;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        } <span class="keywordflow">else</span> <span class="keywordflow">if</span> (depth == 0 &amp;&amp; name[index] == <span class="charliteral">&#39;:&#39;</span> &amp;&amp;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>                   index + 1 &lt; name.size() &amp;&amp; name[index + 1] == <span class="charliteral">&#39;:&#39;</span>) {</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>            scope_start = index + 2;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>            name_end = name.size();</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>            ++index;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        }</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    }</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="keywordflow">if</span> (depth != 0 || name_end &lt;= scope_start) {</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    }</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <span class="keywordflow">return</span> name.substr(scope_start, name_end - scope_start);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>}</div>
+</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T, <span class="keyword">typename</span>... Types&gt;</div>
+<div class="foldopen" id="foldopen00092" data-start="{" data-end="}">
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">   92</a></span><span class="keyword">consteval</span> std::size_t <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">state_index</a>()</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>{</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keyword">constexpr</span> std::array&lt;bool, <span class="keyword">sizeof</span>...(Types)&gt; matches{std::is_same_v&lt;T, Types&gt;...};</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keywordflow">for</span> (std::size_t index = 0; index &lt; matches.size(); ++index) {</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        <span class="keywordflow">if</span> (matches[index]) {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>            <span class="keywordflow">return</span> index;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>        }</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    }</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <span class="keywordflow">throw</span> <span class="stringliteral">&quot;Transition state must be in the state list&quot;</span>;</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>}</div>
+</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
+<div class="foldopen" id="foldopen00103" data-start="{" data-end="}">
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="namespaceStateMachineAnalyzer_1_1detail.html#aec4b3a1f02ad3ce6fd32ce1d11c684e8">  103</a></span><span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#aec4b3a1f02ad3ce6fd32ce1d11c684e8">validate_label</a>(std::string_view label)</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>{</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <span class="keywordtype">bool</span> visible = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keywordtype">char</span> raw_character : label) {</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>        <span class="keyword">const</span> <span class="keyword">auto</span> character = <span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">char</span><span class="keyword">&gt;</span>(raw_character);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keyword">const</span> <span class="keywordtype">bool</span> ascii_letter = (character &gt;= <span class="charliteral">&#39;A&#39;</span> &amp;&amp; character &lt;= <span class="charliteral">&#39;Z&#39;</span>) ||</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>                                  (character &gt;= <span class="charliteral">&#39;a&#39;</span> &amp;&amp; character &lt;= <span class="charliteral">&#39;z&#39;</span>);</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        <span class="keyword">const</span> <span class="keywordtype">bool</span> ascii_digit = character &gt;= <span class="charliteral">&#39;0&#39;</span> &amp;&amp; character &lt;= <span class="charliteral">&#39;9&#39;</span>;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        <span class="keywordflow">if</span> (!(ascii_letter || ascii_digit || character == <span class="charliteral">&#39; &#39;</span> || character == <span class="charliteral">&#39;_&#39;</span> ||</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>              character == <span class="charliteral">&#39;-&#39;</span> || character == <span class="charliteral">&#39;.&#39;</span> || character &gt;= 0x80)) {</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>            <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;Label contains an unsupported character&quot;</span>);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        }</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>        visible = visible || character != <span class="charliteral">&#39; &#39;</span>;</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    }</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordflow">if</span> (!visible) {</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;Label must not be empty or blank&quot;</span>);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    }</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>}</div>
+</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
+<div class="foldopen" id="foldopen00122" data-start="{" data-end="}">
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno"><a class="line" href="namespaceStateMachineAnalyzer_1_1detail.html#a9eaf7e12e28184a6c23aae8fc4c32aec">  122</a></span><span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a9eaf7e12e28184a6c23aae8fc4c32aec">check_output</a>(<span class="keyword">const</span> std::ostream&amp; out)</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>{</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <span class="keywordflow">if</span> (!out) {</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>        <span class="keywordflow">throw</span> std::ios_base::failure(<span class="stringliteral">&quot;Failed to write state machine description&quot;</span>);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    }</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>}</div>
+</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span> </div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> StateTuple, <span class="keyword">typename</span> TransitionTuple&gt;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver.html">  130</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver.html">LabelResolver</a>;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span>... States, <span class="keyword">typename</span>... Transitions&gt;</div>
+<div class="foldopen" id="foldopen00133" data-start="{" data-end="};">
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html">  133</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver.html">LabelResolver</a>&lt;std::tuple&lt;States...&gt;, std::tuple&lt;Transitions...&gt;&gt; {</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Labels&gt;</div>
+<div class="foldopen" id="foldopen00135" data-start="{" data-end="}">
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#a91a800fc3a27b0b2dab80a8623abb164">  135</a></span>    <span class="keyword">static</span> Labels <a class="code hl_function" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#a91a800fc3a27b0b2dab80a8623abb164">resolve</a>(Labels labels)</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    {</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keyword">constexpr</span> std::array&lt;std::string_view, <span class="keyword">sizeof</span>...(States)&gt; default_names{</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>            type_name&lt;States&gt;()...</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        };</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>        <span class="keywordflow">for</span> (std::size_t index = 0; index &lt; <span class="keyword">sizeof</span>...(States); ++index) {</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>            <span class="keywordflow">if</span> (labels.states[index].empty()) {</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>                labels.states[index] = default_names[index];</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>            }</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>            <span class="keywordflow">if</span> (labels.states[index].empty()) {</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>                <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;Cannot determine state type name; provide a label&quot;</span>);</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>            }</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>            <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#aec4b3a1f02ad3ce6fd32ce1d11c684e8">validate_label</a>(labels.states[index]);</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>            <span class="keywordflow">for</span> (std::size_t previous = 0; previous &lt; index; ++previous) {</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>                <span class="keywordflow">if</span> (labels.states[index] == labels.states[previous]) {</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>                    <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;State labels must be distinct&quot;</span>);</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>                }</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>            }</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>        }</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>        resolve_transitions(labels, std::index_sequence_for&lt;Transitions...&gt;{});</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>        <span class="keywordflow">return</span> labels;</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    }</div>
+</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Labels, std::size_t... Indices&gt;</div>
+<div class="foldopen" id="foldopen00160" data-start="{" data-end="}">
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#a6dc76277f75d618fa291f6c3ad99a0b1">  160</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#a6dc76277f75d618fa291f6c3ad99a0b1">resolve_transitions</a>(Labels&amp; labels, std::index_sequence&lt;Indices...&gt;)</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    {</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>        (void)labels;</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>        (resolve_transition&lt;Indices, Transitions&gt;(labels), ...);</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    }</div>
+</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> Index, <span class="keyword">typename</span> Transition, <span class="keyword">typename</span> Labels&gt;</div>
+<div class="foldopen" id="foldopen00167" data-start="{" data-end="}">
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#ae7480e5507b234a0b39fe458dc703e48">  167</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#ae7480e5507b234a0b39fe458dc703e48">resolve_transition</a>(Labels&amp; labels)</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    {</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        <span class="keyword">auto</span>&amp; transition = labels.transitions[Index];</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>        <span class="keywordflow">if</span> (transition.event.empty()) {</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>            transition.event = type_name&lt;typename Transition::event&gt;();</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>        }</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>        <span class="keywordflow">if</span> (transition.event.empty()) {</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>            <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;Cannot determine event type name; provide a label&quot;</span>);</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>        }</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>        <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#aec4b3a1f02ad3ce6fd32ce1d11c684e8">validate_label</a>(transition.event);</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>        <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (std::is_same_v&lt;typename Transition::guard, SimpleStateMachine::Always&gt;) {</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>            <span class="keywordflow">if</span> (!transition.guard.empty()) {</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>                <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;Unguarded transition must not have a guard label&quot;</span>);</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>            }</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>        } <span class="keywordflow">else</span> {</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>            <span class="keywordflow">if</span> (transition.guard.empty()) {</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>                transition.guard = type_name&lt;typename Transition::guard&gt;();</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>            }</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>            <span class="keywordflow">if</span> (transition.guard.empty()) {</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>                <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;Cannot determine guard type name; provide a label&quot;</span>);</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>            }</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>            <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#aec4b3a1f02ad3ce6fd32ce1d11c684e8">validate_label</a>(transition.guard);</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>        }</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    }</div>
+</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>};</div>
+</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span> </div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>} <span class="comment">// namespace detail</span></div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span> </div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Machine&gt;</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">  204</a></span><span class="keyword">class </span><a class="code hl_namespace" href="namespaceStateMachineAnalyzer.html">StateMachineAnalyzer</a>;</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span> </div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Initial, <span class="keyword">typename</span> Context, <span class="keyword">typename</span>... States, <span class="keyword">typename</span>... Transitions&gt;</div>
+<div class="foldopen" id="foldopen00214" data-start="{" data-end="};">
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html">  214</a></span><span class="keyword">class </span><a class="code hl_namespace" href="namespaceStateMachineAnalyzer.html">StateMachineAnalyzer</a>&lt;<a class="code hl_namespace" href="namespaceSimpleStateMachine.html">SimpleStateMachine</a>::StateMachine&lt;</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>    Initial, std::tuple&lt;States...&gt;, std::tuple&lt;Transitions...&gt;, Context&gt;&gt; {</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a2b5a02d49360508bbc091460fa0e744e">  216</a></span>    <span class="keyword">using </span><a class="code hl_class" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html">Machine</a> = <a class="code hl_class" href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a>&lt;</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>        Initial, std::tuple&lt;States...&gt;, std::tuple&lt;Transitions...&gt;, Context&gt;;</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span> </div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a11fb6ac2de665053a0327550a3fa7fe2">  220</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t state_count = <span class="keyword">sizeof</span>...(States); </div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#ac3d7e0549b68890aa2f31146b652bb69">  221</a></span>    <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t transition_count = <span class="keyword">sizeof</span>...(Transitions); </div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span> </div>
+<div class="foldopen" id="foldopen00230" data-start="{" data-end="};">
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01In3ff90ab7b6ac215336e6b7d05b649da2.html">  230</a></span>    <span class="keyword">struct </span>Labels {</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01In3ff90ab7b6ac215336e6b7d05b649da2.html#a3d11421106629bae73e0ef7cf57e0a0b">  231</a></span>        std::array&lt;std::string_view, state_count&gt; states{}; </div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno"><a class="line" href="structStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01In3ff90ab7b6ac215336e6b7d05b649da2.html#a8e19170346143b480ec78bd0fdc2a99a">  232</a></span>        std::array&lt;TransitionLabels, transition_count&gt; transitions{}; </div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>    };</div>
+</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span> </div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a0b734620c2e516d4a9854a5f9c915256">  239</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a0b734620c2e516d4a9854a5f9c915256">StateMachineAnalyzer</a>(<span class="keyword">const</span> <a class="code hl_class" href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html">Machine</a>&amp; machine) <span class="keyword">noexcept</span> { (void)machine; }</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span> </div>
+<div class="foldopen" id="foldopen00248" data-start="{" data-end="}">
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a7238a81363d9570790c3d51e96dfc25a">  248</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a7238a81363d9570790c3d51e96dfc25a">write_transition_table</a>(std::ostream&amp; out, <span class="keyword">const</span> Labels&amp; labels = {}) <span class="keyword">const</span></div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>    {</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>        <span class="keyword">const</span> <span class="keyword">auto</span> resolved = resolve(labels);</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>        out &lt;&lt; <span class="stringliteral">&quot;Initial state: &quot;</span> &lt;&lt; resolved.states[<a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">detail::state_index</a>&lt;Initial, States...&gt;()]</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>            &lt;&lt; <span class="stringliteral">&quot;\n\n| Source | Event | Guard | Target |\n&quot;</span></div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>               <span class="stringliteral">&quot;| --- | --- | --- | --- |\n&quot;</span>;</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>        write_rows(out, resolved, std::index_sequence_for&lt;Transitions...&gt;{});</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>        <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a9eaf7e12e28184a6c23aae8fc4c32aec">detail::check_output</a>(out);</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>    }</div>
+</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span> </div>
+<div class="foldopen" id="foldopen00265" data-start="{" data-end="}">
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a6e9b6aeef086a6c6b945af53d2da4564">  265</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a6e9b6aeef086a6c6b945af53d2da4564">write_mermaid</a>(std::ostream&amp; out, <span class="keyword">const</span> Labels&amp; labels = {}) <span class="keyword">const</span></div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    {</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>        <span class="keyword">const</span> <span class="keyword">auto</span> resolved = resolve(labels);</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>        out &lt;&lt; <span class="stringliteral">&quot;stateDiagram-v2\n&quot;</span>;</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>        <span class="keywordflow">for</span> (std::size_t index = 0; index &lt; state_count; ++index) {</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>            out &lt;&lt; <span class="stringliteral">&quot;    state \&quot;&quot;</span> &lt;&lt; resolved.states[index] &lt;&lt; <span class="stringliteral">&quot;\&quot; as S&quot;</span> &lt;&lt; index &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>        }</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>        out &lt;&lt; <span class="stringliteral">&quot;    [*] --&gt; S&quot;</span> &lt;&lt; <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">detail::state_index</a>&lt;Initial, States...&gt;() &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>        write_edges(out, resolved, std::index_sequence_for&lt;Transitions...&gt;{});</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a9eaf7e12e28184a6c23aae8fc4c32aec">detail::check_output</a>(out);</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    }</div>
+</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span> </div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span><span class="keyword">private</span>:</div>
+<div class="foldopen" id="foldopen00278" data-start="{" data-end="}">
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a406a57c68232aea5289e33cc5fdb0c12">  278</a></span>    <span class="keyword">static</span> Labels <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a406a57c68232aea5289e33cc5fdb0c12">resolve</a>(Labels labels)</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    {</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>        <span class="keyword">auto</span> resolved = <a class="code hl_struct" href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver.html">detail::LabelResolver</a>&lt;std::tuple&lt;States...&gt;, std::tuple&lt;Transitions...&gt;&gt;::resolve(labels);</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; transition : resolved.transitions) {</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>            <span class="keywordflow">if</span> (!transition.action.empty()) {</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>                <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;A flat transition must not have an action label&quot;</span>);</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>            }</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>        }</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>        <span class="keywordflow">return</span> resolved;</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    }</div>
+</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span> </div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>    <span class="keyword">template</span> &lt;std::size_t... Indices&gt;</div>
+<div class="foldopen" id="foldopen00290" data-start="{" data-end="}">
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a09299cc5b016ea7089a3660b6a22f372">  290</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a09299cc5b016ea7089a3660b6a22f372">write_rows</a>(std::ostream&amp; out, <span class="keyword">const</span> Labels&amp; labels, std::index_sequence&lt;Indices...&gt;)</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>    {</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>        (write_row&lt;Indices, Transitions&gt;(out, labels), ...);</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    }</div>
+</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span> </div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> Index, <span class="keyword">typename</span> Transition&gt;</div>
+<div class="foldopen" id="foldopen00296" data-start="{" data-end="}">
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#af1a2a578509dc3f73eeeb42d379b0804">  296</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#af1a2a578509dc3f73eeeb42d379b0804">write_row</a>(std::ostream&amp; out, <span class="keyword">const</span> Labels&amp; labels)</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>    {</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; row = labels.transitions[Index];</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>        out &lt;&lt; <span class="stringliteral">&quot;| &quot;</span> &lt;&lt; labels.states[<a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">detail::state_index</a>&lt;<span class="keyword">typename</span> Transition::source, States...&gt;()]</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>            &lt;&lt; <span class="stringliteral">&quot; | &quot;</span> &lt;&lt; row.event &lt;&lt; <span class="stringliteral">&quot; | &quot;</span> &lt;&lt; (row.guard.empty() ? <span class="stringliteral">&quot;-&quot;</span> : row.guard)</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>            &lt;&lt; <span class="stringliteral">&quot; | &quot;</span> &lt;&lt; labels.states[detail::state_index&lt;typename Transition::target, States...&gt;()]</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>            &lt;&lt; <span class="stringliteral">&quot; |\n&quot;</span>;</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>    }</div>
+</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span> </div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>    <span class="keyword">template</span> &lt;std::size_t... Indices&gt;</div>
+<div class="foldopen" id="foldopen00306" data-start="{" data-end="}">
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#ae3e8adf942fd34882baf4f11fdc76469">  306</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#ae3e8adf942fd34882baf4f11fdc76469">write_edges</a>(std::ostream&amp; out, <span class="keyword">const</span> Labels&amp; labels, std::index_sequence&lt;Indices...&gt;)</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>    {</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>        (write_edge&lt;Indices, Transitions&gt;(out, labels), ...);</div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>    }</div>
+</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span> </div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>    <span class="keyword">template</span> &lt;std::<span class="keywordtype">size_t</span> Index, <span class="keyword">typename</span> Transition&gt;</div>
+<div class="foldopen" id="foldopen00312" data-start="{" data-end="}">
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno"><a class="line" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#aae0106d2923880c9521287fc1abc09a3">  312</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#aae0106d2923880c9521287fc1abc09a3">write_edge</a>(std::ostream&amp; out, <span class="keyword">const</span> Labels&amp; labels)</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>    {</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>        <span class="keyword">const</span> <span class="keyword">auto</span>&amp; row = labels.transitions[Index];</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>        out &lt;&lt; <span class="stringliteral">&quot;    S&quot;</span> &lt;&lt; <a class="code hl_function" href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">detail::state_index</a>&lt;<span class="keyword">typename</span> Transition::source, States...&gt;()</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>            &lt;&lt; <span class="stringliteral">&quot; --&gt; S&quot;</span> &lt;&lt; detail::state_index&lt;typename Transition::target, States...&gt;()</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>            &lt;&lt; <span class="stringliteral">&quot; : &quot;</span> &lt;&lt; row.event;</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>        <span class="keywordflow">if</span> (!row.guard.empty()) {</div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>            out &lt;&lt; <span class="stringliteral">&quot; [&quot;</span> &lt;&lt; row.guard &lt;&lt; <span class="charliteral">&#39;]&#39;</span>;</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>        }</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>        out &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>    }</div>
+</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span> </div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>};</div>
+</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span> </div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Machine&gt;</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno"><a class="line" href="namespaceStateMachineAnalyzer.html#a1482f2b510cb3a37539b86ec7a20b821">  328</a></span><a class="code hl_namespace" href="namespaceStateMachineAnalyzer.html">StateMachineAnalyzer</a>(<span class="keyword">const</span> Machine&amp;) -&gt; <a class="code hl_class" href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer&lt;Machine&gt;</a>;</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span> </div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>} <span class="comment">// namespace StateMachineAnalyzer</span></div>
+<div class="ttc" id="aStateMachine_8hpp_html"><div class="ttname"><a href="StateMachine_8hpp.html">StateMachine.hpp</a></div><div class="ttdoc">Define the flat state machine implementation.</div></div>
+<div class="ttc" id="aclassSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812_html"><div class="ttname"><a href="classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html">SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;</a></div><div class="ttdoc">Implementation of the state machine for state and transition tuples.</div><div class="ttdef"><b>Definition</b> StateMachine.hpp:117</div></div>
+<div class="ttc" id="aclassSimpleStateMachine_1_1StateMachine_html"><div class="ttname"><a href="classSimpleStateMachine_1_1StateMachine.html">SimpleStateMachine::StateMachine</a></div><div class="ttdoc">A flat, synchronous state machine.</div><div class="ttdef"><b>Definition</b> StateMachine.hpp:113</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_a09299cc5b016ea7089a3660b6a22f372"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a09299cc5b016ea7089a3660b6a22f372">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_rows</a></div><div class="ttdeci">static void write_rows(std::ostream &amp;out, const Labels &amp;labels, std::index_sequence&lt; Indices... &gt;)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:290</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_a0b734620c2e516d4a9854a5f9c915256"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a0b734620c2e516d4a9854a5f9c915256">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::StateMachineAnalyzer</a></div><div class="ttdeci">StateMachineAnalyzer(const Machine &amp;machine) noexcept</div><div class="ttdoc">Select a machine definition for analysis.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:239</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_a406a57c68232aea5289e33cc5fdb0c12"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a406a57c68232aea5289e33cc5fdb0c12">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::resolve</a></div><div class="ttdeci">static Labels resolve(Labels labels)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:278</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_a6e9b6aeef086a6c6b945af53d2da4564"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a6e9b6aeef086a6c6b945af53d2da4564">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_mermaid</a></div><div class="ttdeci">void write_mermaid(std::ostream &amp;out, const Labels &amp;labels={}) const</div><div class="ttdoc">Write Mermaid stateDiagram-v2 source.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:265</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_a7238a81363d9570790c3d51e96dfc25a"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#a7238a81363d9570790c3d51e96dfc25a">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_transition_table</a></div><div class="ttdeci">void write_transition_table(std::ostream &amp;out, const Labels &amp;labels={}) const</div><div class="ttdoc">Write a Markdown transition table.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:248</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_aae0106d2923880c9521287fc1abc09a3"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#aae0106d2923880c9521287fc1abc09a3">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_edge</a></div><div class="ttdeci">static void write_edge(std::ostream &amp;out, const Labels &amp;labels)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:312</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_ae3e8adf942fd34882baf4f11fdc76469"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#ae3e8adf942fd34882baf4f11fdc76469">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_edges</a></div><div class="ttdeci">static void write_edges(std::ostream &amp;out, const Labels &amp;labels, std::index_sequence&lt; Indices... &gt;)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:306</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419_html_af1a2a578509dc3f73eeeb42d379b0804"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer_3_01SimpleStateMachine_1_1StateMachine_3_01Ini7b844769c233700341e8a5572c91d419.html#af1a2a578509dc3f73eeeb42d379b0804">StateMachineAnalyzer::StateMachineAnalyzer&lt; SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt; &gt;::write_row</a></div><div class="ttdeci">static void write_row(std::ostream &amp;out, const Labels &amp;labels)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:296</div></div>
+<div class="ttc" id="aclassStateMachineAnalyzer_1_1StateMachineAnalyzer_html"><div class="ttname"><a href="classStateMachineAnalyzer_1_1StateMachineAnalyzer.html">StateMachineAnalyzer::StateMachineAnalyzer</a></div><div class="ttdoc">Describe the static states and transitions of a supported machine.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:204</div></div>
+<div class="ttc" id="anamespaceSimpleStateMachine_html"><div class="ttname"><a href="namespaceSimpleStateMachine.html">SimpleStateMachine</a></div><div class="ttdef"><b>Definition</b> ActionGuardBase.hpp:29</div></div>
+<div class="ttc" id="anamespaceStateMachineAnalyzer_1_1detail_html_a11d86e3509fd76390301b3a4e957d4cf"><div class="ttname"><a href="namespaceStateMachineAnalyzer_1_1detail.html#a11d86e3509fd76390301b3a4e957d4cf">StateMachineAnalyzer::detail::type_name</a></div><div class="ttdeci">constexpr std::string_view type_name()</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:58</div></div>
+<div class="ttc" id="anamespaceStateMachineAnalyzer_1_1detail_html_a14295039ab72fcc0dd958419e23d6557"><div class="ttname"><a href="namespaceStateMachineAnalyzer_1_1detail.html#a14295039ab72fcc0dd958419e23d6557">StateMachineAnalyzer::detail::state_index</a></div><div class="ttdeci">consteval std::size_t state_index()</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:92</div></div>
+<div class="ttc" id="anamespaceStateMachineAnalyzer_1_1detail_html_a9eaf7e12e28184a6c23aae8fc4c32aec"><div class="ttname"><a href="namespaceStateMachineAnalyzer_1_1detail.html#a9eaf7e12e28184a6c23aae8fc4c32aec">StateMachineAnalyzer::detail::check_output</a></div><div class="ttdeci">void check_output(const std::ostream &amp;out)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:122</div></div>
+<div class="ttc" id="anamespaceStateMachineAnalyzer_1_1detail_html_aec4b3a1f02ad3ce6fd32ce1d11c684e8"><div class="ttname"><a href="namespaceStateMachineAnalyzer_1_1detail.html#aec4b3a1f02ad3ce6fd32ce1d11c684e8">StateMachineAnalyzer::detail::validate_label</a></div><div class="ttdeci">void validate_label(std::string_view label)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:103</div></div>
+<div class="ttc" id="anamespaceStateMachineAnalyzer_html"><div class="ttname"><a href="namespaceStateMachineAnalyzer.html">StateMachineAnalyzer</a></div><div class="ttdef"><b>Definition</b> HierarchyStateMachineAnalyzer.hpp:41</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1TransitionLabels_html"><div class="ttname"><a href="structStateMachineAnalyzer_1_1TransitionLabels.html">StateMachineAnalyzer::TransitionLabels</a></div><div class="ttdoc">Display labels for one transition, in transition-table order.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:49</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1TransitionLabels_html_a346e1a3834cb9df1e96acb32d4e34e9e"><div class="ttname"><a href="structStateMachineAnalyzer_1_1TransitionLabels.html#a346e1a3834cb9df1e96acb32d4e34e9e">StateMachineAnalyzer::TransitionLabels::action</a></div><div class="ttdeci">std::string_view action</div><div class="ttdoc">Internal action label, or empty for automatic naming.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:52</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1TransitionLabels_html_ab68d73fc9c7ae25f0e72866e07817354"><div class="ttname"><a href="structStateMachineAnalyzer_1_1TransitionLabels.html#ab68d73fc9c7ae25f0e72866e07817354">StateMachineAnalyzer::TransitionLabels::event</a></div><div class="ttdeci">std::string_view event</div><div class="ttdoc">Event label, or empty for automatic naming.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:50</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1TransitionLabels_html_abbeea74bd56dc1b7418d8e69cefe9036"><div class="ttname"><a href="structStateMachineAnalyzer_1_1TransitionLabels.html#abbeea74bd56dc1b7418d8e69cefe9036">StateMachineAnalyzer::TransitionLabels::guard</a></div><div class="ttdeci">std::string_view guard</div><div class="ttdoc">Guard label, or empty for automatic naming.</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:51</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad_html_a6dc76277f75d618fa291f6c3ad99a0b1"><div class="ttname"><a href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#a6dc76277f75d618fa291f6c3ad99a0b1">StateMachineAnalyzer::detail::LabelResolver&lt; std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt; &gt;::resolve_transitions</a></div><div class="ttdeci">static void resolve_transitions(Labels &amp;labels, std::index_sequence&lt; Indices... &gt;)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:160</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad_html_a91a800fc3a27b0b2dab80a8623abb164"><div class="ttname"><a href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#a91a800fc3a27b0b2dab80a8623abb164">StateMachineAnalyzer::detail::LabelResolver&lt; std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt; &gt;::resolve</a></div><div class="ttdeci">static Labels resolve(Labels labels)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:135</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad_html_ae7480e5507b234a0b39fe458dc703e48"><div class="ttname"><a href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver_3_01std_1_1tuple_3_01States_8_8_8_01_4_00_1edc9611f8a6c5b05e4a599fea17dfad.html#ae7480e5507b234a0b39fe458dc703e48">StateMachineAnalyzer::detail::LabelResolver&lt; std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt; &gt;::resolve_transition</a></div><div class="ttdeci">static void resolve_transition(Labels &amp;labels)</div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:167</div></div>
+<div class="ttc" id="astructStateMachineAnalyzer_1_1detail_1_1LabelResolver_html"><div class="ttname"><a href="structStateMachineAnalyzer_1_1detail_1_1LabelResolver.html">StateMachineAnalyzer::detail::LabelResolver</a></div><div class="ttdef"><b>Definition</b> StateMachineAnalyzer.hpp:130</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+構築:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

@@ -1,0 +1,3 @@
+<map id="HierarchyStateMachine::InternalTransition&lt; State, Event, Action, Guard &gt;" name="HierarchyStateMachine::InternalTransition&lt; State, Event, Action, Guard &gt;">
+<area shape="rect" id="Node000001" title="An event&#45;driven transition which does not exit or enter a state." alt="" coords="5,5,172,115"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::emit" name="SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;::emit">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,208,89"/>
+<area shape="rect" id="Node000002" href="$namespaceSimpleStateMachine_1_1detail.html#ad604c45274b8cfae11e9a3a9194945ba" title=" " alt="" coords="256,27,412,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,45,242,45,242,50,209,50"/>
+</map>

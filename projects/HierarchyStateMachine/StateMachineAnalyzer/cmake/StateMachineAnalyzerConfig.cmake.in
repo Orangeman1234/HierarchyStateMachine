@@ -1,0 +1,7 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(SimpleStateMachine CONFIG)
+find_dependency(HierarchyStateMachineCore CONFIG)
+include("${CMAKE_CURRENT_LIST_DIR}/StateMachineAnalyzerTargets.cmake")
+check_required_components(StateMachineAnalyzer)

@@ -1,0 +1,270 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>HierarchyStateMachine: HierarchyStateMachineCore/include/HierarchyStateMachine/HierarchyStateMachine.hpp ファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">HierarchyStateMachine<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','検索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_376f89565af655cdb13610248c102d60.html">HierarchyStateMachineCore</a></li><li class="navelem"><a class="el" href="dir_78f313c03e271cb755dd451ae5321f44.html">include</a></li><li class="navelem"><a class="el" href="dir_88e0840abdf82084e13b9958b8fb7549.html">HierarchyStateMachine</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">クラス</a> &#124;
+<a href="#namespaces">名前空間</a> &#124;
+<a href="#enum-members">列挙型</a> &#124;
+<a href="#func-members">関数</a> &#124;
+<a href="#var-members">変数</a>  </div>
+  <div class="headertitle"><div class="title">HierarchyStateMachine.hpp ファイル</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Define the hierarchical state machine and its transitions.  
+<a href="#details">[詳解]</a></p>
+<div class="textblock"><code>#include &lt;<a class="el" href="StateMachine_8hpp_source.html">SimpleStateMachine/StateMachine.hpp</a>&gt;</code><br />
+<code>#include &lt;array&gt;</code><br />
+<code>#include &lt;concepts&gt;</code><br />
+<code>#include &lt;cstddef&gt;</code><br />
+<code>#include &lt;functional&gt;</code><br />
+<code>#include &lt;mutex&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;tuple&gt;</code><br />
+<code>#include &lt;type_traits&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+HierarchyStateMachine.hpp の依存先関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="HierarchyStateMachine_8hpp__incl.png" border="0" usemap="#aHierarchyStateMachineCore_2include_2HierarchyStateMachine_2HierarchyStateMachine_8hpp" alt=""/></div>
+<map name="aHierarchyStateMachineCore_2include_2HierarchyStateMachine_2HierarchyStateMachine_8hpp" id="aHierarchyStateMachineCore_2include_2HierarchyStateMachine_2HierarchyStateMachine_8hpp">
+<area shape="rect" title="Define the hierarchical state machine and its transitions." alt="" coords="1857,5,2087,60"/>
+<area shape="rect" href="StateMachine_8hpp.html" title="Define the flat state machine implementation." alt="" coords="1289,108,1445,148"/>
+<area shape="poly" title=" " alt="" coords="1857,54,1459,115,1458,110,1857,49"/>
+<area shape="rect" title=" " alt="" coords="478,269,549,295"/>
+<area shape="poly" title=" " alt="" coords="1857,39,1511,47,1067,61,660,82,513,96,427,111,381,125,346,139,317,160,290,197,284,219,291,236,308,250,334,260,399,273,464,278,464,283,398,278,332,265,306,254,287,239,279,219,286,195,313,156,343,134,380,120,426,105,513,90,660,77,1067,56,1511,41,1857,33"/>
+<area shape="rect" title=" " alt="" coords="835,269,890,295"/>
+<area shape="poly" title=" " alt="" coords="1857,39,1476,51,1233,63,982,79,743,100,536,126,451,142,382,159,331,178,301,198,296,209,301,219,327,232,378,244,527,261,693,271,822,277,822,282,692,277,527,266,377,249,325,237,297,223,290,209,297,194,328,173,380,154,450,137,535,121,742,94,982,74,1233,58,1476,46,1857,34"/>
+<area shape="rect" title=" " alt="" coords="1537,269,1629,295"/>
+<area shape="poly" title=" " alt="" coords="2036,58,2096,89,2152,129,2171,151,2183,175,2182,199,2168,223,2146,231,2098,239,1953,255,1642,279,1642,274,1952,250,2097,234,2144,226,2165,219,2177,198,2177,176,2167,154,2148,133,2094,94,2033,62"/>
+<area shape="rect" title=" " alt="" coords="1799,269,1859,295"/>
+<area shape="poly" title=" " alt="" coords="2088,38,2122,47,2157,61,2187,80,2213,106,2230,136,2237,165,2231,194,2213,223,2189,241,2153,254,2109,265,2060,272,1958,281,1873,283,1873,278,1958,275,2060,267,2108,259,2152,249,2186,236,2209,220,2226,192,2231,166,2225,138,2209,110,2184,84,2154,66,2121,52,2086,43"/>
+<area shape="rect" title=" " alt="" coords="5,269,85,295"/>
+<area shape="poly" title=" " alt="" coords="1857,38,1522,43,1079,55,642,76,460,92,323,111,243,121,177,128,149,136,121,149,92,169,63,198,55,211,50,225,46,256,41,255,45,224,50,208,59,194,89,165,118,144,147,131,177,123,242,116,322,105,460,87,641,71,1079,49,1522,37,1857,32"/>
+<area shape="rect" title=" " alt="" coords="1867,196,1954,221"/>
+<area shape="poly" title=" " alt="" coords="1965,61,1922,184,1917,182,1960,59"/>
+<area shape="rect" title=" " alt="" coords="1979,196,2043,221"/>
+<area shape="poly" title=" " alt="" coords="1980,60,2008,182,2003,183,1975,61"/>
+<area shape="rect" title=" " alt="" coords="2067,196,2154,221"/>
+<area shape="poly" title=" " alt="" coords="1995,59,2095,184,2091,187,1991,62"/>
+<area shape="rect" title=" " alt="" coords="2280,115,2336,141"/>
+<area shape="poly" title=" " alt="" coords="2087,57,2173,79,2262,105,2269,108,2267,113,2261,111,2172,84,2086,62"/>
+<area shape="rect" href="ActionGuardBase_8hpp.html" title="Define the action guard interface." alt="" coords="519,196,681,221"/>
+<area shape="poly" title=" " alt="" coords="1289,139,695,199,694,193,1288,134"/>
+<area shape="rect" href="EventBase_8hpp.html" title="Define the base type for events." alt="" coords="706,196,825,221"/>
+<area shape="poly" title=" " alt="" coords="1289,142,844,199,839,199,838,194,844,193,1288,136"/>
+<area shape="rect" href="SMContextBase_8hpp.html" title="Define the non&#45;owning shared context base." alt="" coords="1449,196,1602,221"/>
+<area shape="poly" title=" " alt="" coords="1406,146,1491,188,1489,192,1403,150"/>
+<area shape="poly" title=" " alt="" coords="1288,133,1184,137,1065,148,959,168,918,181,890,198,879,210,872,225,866,256,861,255,867,223,875,207,886,194,916,176,958,162,1065,143,1183,132,1288,128"/>
+<area shape="poly" title=" " alt="" coords="1446,137,1546,159,1589,175,1615,194,1622,211,1620,228,1604,260,1599,257,1615,227,1617,211,1611,198,1586,180,1545,164,1444,143"/>
+<area shape="poly" title=" " alt="" coords="1445,129,1540,135,1646,146,1741,165,1778,178,1804,194,1816,207,1824,223,1831,255,1826,256,1819,225,1811,210,1801,198,1776,183,1740,170,1645,151,1540,140,1445,134"/>
+<area shape="rect" href="SMStrategyBase_8hpp.html" title="Define the state behavior strategy interface." alt="" coords="1127,196,1284,221"/>
+<area shape="poly" title=" " alt="" coords="1329,150,1243,192,1240,188,1327,146"/>
+<area shape="rect" href="StateBase_8hpp.html" title="Define the base type for states." alt="" coords="1309,196,1425,221"/>
+<area shape="poly" title=" " alt="" coords="1369,148,1369,182,1364,182,1364,148"/>
+<area shape="rect" href="Trace_8hpp.html" title="Define state machine trace records and sinks." alt="" coords="101,196,185,221"/>
+<area shape="poly" title=" " alt="" coords="1288,137,299,199,199,206,198,200,298,193,1288,131"/>
+<area shape="poly" title=" " alt="" coords="1288,132,1004,132,627,140,443,148,281,160,158,177,116,187,89,198,76,210,66,225,53,257,48,255,61,222,72,206,87,194,114,182,157,172,281,155,442,143,627,135,1004,127,1288,126"/>
+<area shape="rect" href="Transition_8hpp.html" title="Define transition types and the default guard." alt="" coords="1678,196,1791,221"/>
+<area shape="poly" title=" " alt="" coords="1445,143,1668,191,1667,196,1444,148"/>
+<area shape="rect" href="TransitionGuardBase_8hpp.html" title="Define the transition guard interface." alt="" coords="311,196,495,221"/>
+<area shape="poly" title=" " alt="" coords="1289,137,954,161,509,199,508,193,953,156,1288,132"/>
+<area shape="rect" href="TransitionGuardBinding_8hpp.html" title="Bind caller&#45;owned transition guards." alt="" coords="901,196,1102,221"/>
+<area shape="poly" title=" " alt="" coords="1289,149,1068,196,1067,191,1288,143"/>
+<area shape="poly" title=" " alt="" coords="1445,137,1848,193,1854,194,1853,200,1848,199,1444,142"/>
+<area shape="poly" title=" " alt="" coords="1445,132,1679,153,1823,171,1966,193,1966,193,1965,199,1965,199,1822,176,1679,159,1445,137"/>
+<area shape="poly" title=" " alt="" coords="1445,132,1711,153,1880,171,2054,193,2054,199,1880,176,1710,158,1445,137"/>
+<area shape="poly" title=" " alt="" coords="1449,223,1436,224,1179,245,926,262,563,281,563,276,926,257,1178,240,1436,219,1448,217"/>
+<area shape="poly" title=" " alt="" coords="1449,223,1436,224,904,279,903,274,1436,219,1448,217"/>
+<area shape="poly" title=" " alt="" coords="1537,220,1567,257,1563,260,1533,223"/>
+<area shape="poly" title=" " alt="" coords="1575,219,1786,268,1785,273,1574,224"/>
+<area shape="poly" title=" " alt="" coords="185,215,465,269,464,274,184,221"/>
+<area shape="poly" title=" " alt="" coords="129,224,74,263,71,259,125,219"/>
+<area shape="rect" title=" " alt="" coords="110,269,207,295"/>
+<area shape="poly" title=" " alt="" coords="148,221,156,256,151,257,143,222"/>
+<area shape="poly" title=" " alt="" coords="923,224,562,276,562,271,923,219"/>
+<area shape="poly" title=" " alt="" coords="1095,219,1523,271,1523,276,1094,224"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+被依存関係図:</div>
+<div class="dyncontent">
+<div class="center"><img src="HierarchyStateMachine_8hpp__dep__incl.png" border="0" usemap="#aHierarchyStateMachineCore_2include_2HierarchyStateMachine_2HierarchyStateMachine_8hppdep" alt=""/></div>
+<map name="aHierarchyStateMachineCore_2include_2HierarchyStateMachine_2HierarchyStateMachine_8hppdep" id="aHierarchyStateMachineCore_2include_2HierarchyStateMachine_2HierarchyStateMachine_8hppdep">
+<area shape="rect" title="Define the hierarchical state machine and its transitions." alt="" coords="22,5,251,60"/>
+<area shape="rect" href="HierarchyStateMachineAnalyzer_8hpp.html" title="Describe hierarchical state machines as reports and diagrams." alt="" coords="5,108,268,163"/>
+<area shape="poly" title=" " alt="" coords="139,74,139,108,134,108,134,74"/>
+</map>
+</div>
+</div>
+<p><a href="HierarchyStateMachine_8hpp_source.html">[ソースコード]</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHierarchyStateMachine_1_1HierarchicalStateBase.html">HierarchyStateMachine::HierarchicalStateBase</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A state with an explicitly invoked action.  <a href="classHierarchyStateMachine_1_1HierarchicalStateBase.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1StateNode.html">HierarchyStateMachine::StateNode&lt; State, Parent, InitialChild, RegionTag &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Declare a state, its immediate parent, and its initial child.  <a href="structHierarchyStateMachine_1_1StateNode.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1Region.html">HierarchyStateMachine::Region&lt; Parent, Tag, Initial &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Declare one orthogonal region of a composite state.  <a href="structHierarchyStateMachine_1_1Region.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1InternalTransition.html">HierarchyStateMachine::InternalTransition&lt; State, Event, Action, Guard &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An event-driven transition which does not exit or enter a state.  <a href="structHierarchyStateMachine_1_1InternalTransition.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1HistoryTransition.html">HierarchyStateMachine::HistoryTransition&lt; Source, Event, Target, Mode, Guard &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An external transition restoring a composite state's history.  <a href="structHierarchyStateMachine_1_1HistoryTransition.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1detail_1_1UniqueTypes.html">HierarchyStateMachine::detail::UniqueTypes&lt; Types &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1detail_1_1UniqueTypes_3_01First_00_01Rest_8_8_8_01_4.html">HierarchyStateMachine::detail::UniqueTypes&lt; First, Rest... &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHierarchyStateMachine_1_1ActiveStatesView_3_01std_1_1tuple_3_01Nodes_8_8_8_01_4_01_4.html">HierarchyStateMachine::ActiveStatesView&lt; std::tuple&lt; Nodes... &gt; &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Active-state view for a tuple of state declarations.  <a href="classHierarchyStateMachine_1_1ActiveStatesView_3_01std_1_1tuple_3_01Nodes_8_8_8_01_4_01_4.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHierarchyStateMachine_1_1HierarchicalTransitionGuardBase.html">HierarchyStateMachine::HierarchicalTransitionGuardBase&lt; Source, Event, Target, Context, View &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Polymorphic guard with read-only access to the active hierarchy.  <a href="classHierarchyStateMachine_1_1HierarchicalTransitionGuardBase.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHierarchyStateMachine_1_1HierarchicalTransitionGuardBase_3_01Source_00_01Event_00_01Target_00_01void_00_01View_01_4.html">HierarchyStateMachine::HierarchicalTransitionGuardBase&lt; Source, Event, Target, void, View &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hierarchy-aware guard for a machine without shared context.  <a href="classHierarchyStateMachine_1_1HierarchicalTransitionGuardBase_3_01Source_00_01Event_00_01Target_00_01void_00_01View_01_4.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_00e94b6f9e4ec2c39b7e6181735f53baf8.html">HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hierarchical implementation for state-node and transition tuples.  <a href="classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_00e94b6f9e4ec2c39b7e6181735f53baf8.html#details">[詳解]</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_0c956b32f46115f7c9021869e80adc55d.html">HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::EmptySlot</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_075452add12f0126d8120728bcc3405bd.html">HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::Selection</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_000ae04b61c7fe7f7b254937e43ced647f.html">HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::GuardScope</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_00b29240240a599e91c0776ea2db7ecc0a.html">HierarchyStateMachine::StateMachine&lt; Initial, std::tuple&lt; Nodes... &gt;, std::tuple&lt; Transitions... &gt;, Context, std::tuple&lt; Regions... &gt; &gt;::CallbackScope</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
+名前空間</h2></td></tr>
+<tr class="memitem:namespaceHierarchyStateMachine" id="r_namespaceHierarchyStateMachine"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine.html">HierarchyStateMachine</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespaceHierarchyStateMachine_1_1detail" id="r_namespaceHierarchyStateMachine_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html">HierarchyStateMachine::detail</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+列挙型</h2></td></tr>
+<tr class="memitem:a8d7991567070237ba225e5905fc86abe" id="r_a8d7991567070237ba225e5905fc86abe"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine.html#a8d7991567070237ba225e5905fc86abe">HierarchyStateMachine::HistoryMode</a> { <a class="el" href="namespaceHierarchyStateMachine.html#a8d7991567070237ba225e5905fc86abeae834955cdb1984d34b24c53ebe5bf211">HierarchyStateMachine::shallow</a>
+, <a class="el" href="namespaceHierarchyStateMachine.html#a8d7991567070237ba225e5905fc86abea6627415e807ee33c7302917216e7da68">HierarchyStateMachine::deep</a>
+ }</td></tr>
+<tr class="memdesc:a8d7991567070237ba225e5905fc86abe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scope of a composite state's restored history.  <a href="namespaceHierarchyStateMachine.html#a8d7991567070237ba225e5905fc86abe">[詳解]</a><br /></td></tr>
+<tr class="separator:a8d7991567070237ba225e5905fc86abe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf4ad106216d8ec3912ca35f21ee6cb0" id="r_aaf4ad106216d8ec3912ca35f21ee6cb0"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#aaf4ad106216d8ec3912ca35f21ee6cb0">HierarchyStateMachine::detail::Restoration</a> { <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#aaf4ad106216d8ec3912ca35f21ee6cb0acc51b81974287ab79cef9e94fe778cc9">HierarchyStateMachine::detail::initial</a>
+, <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#aaf4ad106216d8ec3912ca35f21ee6cb0ae834955cdb1984d34b24c53ebe5bf211">HierarchyStateMachine::detail::shallow</a>
+, <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#aaf4ad106216d8ec3912ca35f21ee6cb0a6627415e807ee33c7302917216e7da68">HierarchyStateMachine::detail::deep</a>
+ }</td></tr>
+<tr class="separator:aaf4ad106216d8ec3912ca35f21ee6cb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+関数</h2></td></tr>
+<tr class="memitem:ab505d3087e940de71405b90dced51a5e" id="r_ab505d3087e940de71405b90dced51a5e"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> State , typename... Nodes&gt; </td></tr>
+<tr class="memitem:ab505d3087e940de71405b90dced51a5e"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">consteval</a> std::size_t&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#ab505d3087e940de71405b90dced51a5e">HierarchyStateMachine::detail::state_index</a> ()</td></tr>
+<tr class="separator:ab505d3087e940de71405b90dced51a5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:a108e4c1eec1136a2874a02dfd2bacd79" id="r_a108e4c1eec1136a2874a02dfd2bacd79"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:a108e4c1eec1136a2874a02dfd2bacd79"><td class="memTemplItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">HierarchyStateMachine::detail::is_internal_transition</a> = false</td></tr>
+<tr class="separator:a108e4c1eec1136a2874a02dfd2bacd79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d69dad6a971ef76bf6d74ec1c1b5a2b" id="r_a7d69dad6a971ef76bf6d74ec1c1b5a2b"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> State , <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> Event , <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">Action</a> , <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">Guard</a> &gt; </td></tr>
+<tr class="memitem:a7d69dad6a971ef76bf6d74ec1c1b5a2b"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">constexpr</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">bool</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a7d69dad6a971ef76bf6d74ec1c1b5a2b">HierarchyStateMachine::detail::is_internal_transition&lt; InternalTransition&lt; State, Event, Action, Guard &gt; &gt;</a> = <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">true</a></td></tr>
+<tr class="separator:a7d69dad6a971ef76bf6d74ec1c1b5a2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9bc9cccf0419b3d12cffa50a37eceee0" id="r_a9bc9cccf0419b3d12cffa50a37eceee0"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">T</a> &gt; </td></tr>
+<tr class="memitem:a9bc9cccf0419b3d12cffa50a37eceee0"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">constexpr</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">bool</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a9bc9cccf0419b3d12cffa50a37eceee0">HierarchyStateMachine::detail::is_history_transition</a> = <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">false</a></td></tr>
+<tr class="separator:a9bc9cccf0419b3d12cffa50a37eceee0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad02a883738df137a7a4ee67b2f3c60c4" id="r_ad02a883738df137a7a4ee67b2f3c60c4"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">Source</a> , <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> Event , <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">Target</a> , <a class="el" href="namespaceHierarchyStateMachine.html#a8d7991567070237ba225e5905fc86abe">HistoryMode</a> Mode, <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">typename</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">Guard</a> &gt; </td></tr>
+<tr class="memitem:ad02a883738df137a7a4ee67b2f3c60c4"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">constexpr</a> <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">bool</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#ad02a883738df137a7a4ee67b2f3c60c4">HierarchyStateMachine::detail::is_history_transition&lt; HistoryTransition&lt; Source, Event, Target, Mode, Guard &gt; &gt;</a> = <a class="el" href="namespaceHierarchyStateMachine_1_1detail.html#a108e4c1eec1136a2874a02dfd2bacd79">true</a></td></tr>
+<tr class="separator:ad02a883738df137a7a4ee67b2f3c60c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">詳解</h2>
+<div class="textblock"><p>Define the hierarchical state machine and its transitions. </p>
+<dl class="section copyright"><dt>著作権所有</dt><dd>Copyright (c) 2026 Atsushi Oshiro </dd></dl>
+<dl class="section user"><dt>License: MIT License</dt><dd></dd></dl>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. </p>
+</div></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+構築:&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

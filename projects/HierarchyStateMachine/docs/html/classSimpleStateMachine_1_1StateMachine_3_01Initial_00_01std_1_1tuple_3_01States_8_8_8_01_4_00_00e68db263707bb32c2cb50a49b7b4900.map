@@ -1,0 +1,7 @@
+<map id="SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;" name="SimpleStateMachine::StateMachine&lt; Initial, std::tuple&lt; States... &gt;, std::tuple&lt; Transitions... &gt;, Context &gt;">
+<area shape="rect" id="Node000001" title="Implementation of the state machine for state and transition tuples." alt="" coords="67,188,262,852"/>
+<area shape="rect" id="Node000002" href="$classSimpleStateMachine_1_1StateBase.html" title="Base class for states and their entry and exit callbacks." alt="" coords="5,5,153,125"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,125,102,171,97,172,88,126"/>
+<area shape="rect" id="Node000003" href="$classSimpleStateMachine_1_1TraceSink.html" title="Caller&#45;owned sink for synchronous, non&#45;throwing trace callbacks." alt="" coords="177,15,325,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="245,116,234,173,228,172,239,115"/>
+</map>

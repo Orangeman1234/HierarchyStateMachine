@@ -1,0 +1,7 @@
+<map id="SimpleStateMachine::ActionGuardBase::CanAct" name="SimpleStateMachine::ActionGuardBase::CanAct">
+<area shape="rect" id="Node000001" title="Decide whether the action may execute." alt="" coords="297,86,493,126"/>
+<area shape="rect" id="Node000002" href="$classSimpleStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01States_8_8_8_01_4_00_013750ccc318318d74418cb100b397812.html#a05d50d605c6c1caa84c14c1d454ee839" title="Run an action using a caller&#45;owned polymorphic guard." alt="" coords="19,5,236,89"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,86,236,74,237,69,291,80"/>
+<area shape="rect" id="Node000003" href="$classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_00e94b6f9e4ec2c39b7e6181735f53baf8.html#a1036dc16ab5da85b5ac235f28a131ac3" title="Invoke an action with an existing ActionGuardBase guard." alt="" coords="5,114,249,213"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="289,131,250,140,249,135,288,126"/>
+</map>

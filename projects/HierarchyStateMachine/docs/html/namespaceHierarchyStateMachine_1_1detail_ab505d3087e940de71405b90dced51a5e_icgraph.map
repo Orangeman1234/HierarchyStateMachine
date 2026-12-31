@@ -1,0 +1,9 @@
+<map id="HierarchyStateMachine::detail::state_index" name="HierarchyStateMachine::detail::state_index">
+<area shape="rect" id="Node000001" title=" " alt="" coords="297,128,472,168"/>
+<area shape="rect" id="Node000002" href="$classHierarchyStateMachine_1_1ActiveStatesView_3_01std_1_1tuple_3_01Nodes_8_8_8_01_4_01_4.html#a9c40770dfbfdbfc124c4f58731725e41" title="Test whether a state in any hierarchy level is active." alt="" coords="38,5,217,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="328,124,248,89,216,76,218,71,250,84,330,120"/>
+<area shape="rect" id="Node000003" href="$classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_00e94b6f9e4ec2c39b7e6181735f53baf8.html#a0e270261808f756dd5fc3c319a34fc65" title=" " alt="" coords="5,99,249,197"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="284,151,250,151,250,145,284,145"/>
+<area shape="rect" id="Node000004" href="$classHierarchyStateMachine_1_1StateMachine_3_01Initial_00_01std_1_1tuple_3_01Nodes_8_8_8_01_4_00e94b6f9e4ec2c39b7e6181735f53baf8.html#a326ed1707190b019f53c9daa8a5d2fbf" title=" " alt="" coords="5,221,249,320"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="330,177,232,224,230,219,328,172"/>
+</map>

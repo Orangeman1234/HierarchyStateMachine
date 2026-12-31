@@ -1,0 +1,2 @@
+add_executable(SimpleStateMachineExample BasicStateMachine/main.cpp)
+target_link_libraries(SimpleStateMachineExample PRIVATE SimpleStateMachine::SimpleStateMachine)

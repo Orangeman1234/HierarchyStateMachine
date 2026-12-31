@@ -1,0 +1,7 @@
+<map id="クラス階層図" name="クラス階層図">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,60,117,85"/>
+<area shape="rect" id="Node000001" href="$structHierarchyStateMachine_1_1detail_1_1UniqueTypes.html" title=" " alt="" coords="165,5,340,60"/>
+<area shape="poly" id="edge5_Node000000_Node000001" title=" " alt="" coords="130,56,165,48,166,54,132,61"/>
+<area shape="rect" id="Node000002" href="$structSimpleStateMachine_1_1detail_1_1UniqueTypes.html" title=" " alt="" coords="173,84,332,139"/>
+<area shape="poly" id="edge6_Node000000_Node000002" title=" " alt="" coords="132,84,174,93,173,98,131,89"/>
+</map>
